@@ -1654,6 +1654,556 @@ const BBDD_PREGUNTAS = [
       "200 g de HC, 50 g de proteínas y 120 g de lípidos"
     ],
     "correcta": 1
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.1. ¿Qué elementos químicos componen fundamentalmente a los hidratos de carbono o glúcidos?",
+    "opciones": [
+      "Carbono, hidrógeno y oxígeno",
+      "Carbono, nitrógeno, fósforo y azufre",
+      "Hidrógeno, oxígeno, calcio y hierro",
+      "Carbono, oxígeno y sodio exclusivamente"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.2. Desde el punto de vista químico, ¿cómo se definen los hidratos de carbono simples?",
+    "opciones": [
+      "Ésteres de ácidos grasos con glicerol",
+      "Polihidroxialdehídos o polihidroxicetonas (compuestos con grupos hidroxilo y un grupo aldehído o cetona)",
+      "Cadenas lineales de aminoácidos unidos por enlaces peptídicos",
+      "Polímeros inorgánicos de fosfato y calcio"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.3. ¿Cuál es el valor energético fisiológico estándar que aportan los hidratos de carbono digeribles?",
+    "opciones": [
+      "9 kcal por gramo",
+      "7 kcal por gramo",
+      "4 kcal por gramo",
+      "2 kcal por gramo"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.4. Según su estructura química, ¿en qué cinco grandes grupos se clasifican los hidratos de carbono?",
+    "opciones": [
+      "Saturados, monoinsaturados, poliinsaturados, trans y colesterol",
+      "Esenciales, no esenciales, semiesenciales, animales y vegetales",
+      "Hidrosolubles, liposolubles, minerales, oligoelementos y agua",
+      "Monosacáridos, disacáridos, oligosacáridos, polisacáridos digeribles y polisacáridos no digeribles"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.5. Según la clasificación química de los monosacáridos, ¿cuáles de los siguientes son pentosas?",
+    "opciones": [
+      "D-xilosa, D-ribosa y D-arabinosa",
+      "D-glucosa, D-fructosa y D-galactosa",
+      "Sacarosa, lactosa y maltosa",
+      "Almidón, glucógeno y celulosa"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.6. ¿Cuáles son las tres hexosas (monosacáridos de 6 carbonos) más importantes en la alimentación humana?",
+    "opciones": [
+      "D-ribosa, D-xilosa y D-arabinosa",
+      "D-glucosa, D-fructosa y D-galactosa",
+      "Maltosa, sacarosa y lactosa",
+      "Rafinosa, maltotriosa y maltodextrina"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.7. ¿Por qué es tan relevante la glucosa en el metabolismo humano?",
+    "opciones": [
+      "Porque no puede ser utilizada por el cerebro",
+      "Porque solo se obtiene a partir de la digestión de las grasas",
+      "Porque es el principal combustible energético celular y la fuente prioritaria para el sistema nervioso central y los eritrocitos",
+      "Porque es un polisacárido no digerible que actúa como fibra"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.8. ¿Cuál es el monosacárido con mayor poder edulcorante natural, abundante en frutas y miel?",
+    "opciones": [
+      "Galactosa",
+      "Ribosa",
+      "Xilosa",
+      "Fructosa"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.9. ¿Dónde se encuentra principalmente la galactosa en la dieta habitual?",
+    "opciones": [
+      "Formando parte de la lactosa en la leche y productos lácteos",
+      "En estado libre en grandes cantidades en el aceite de oliva",
+      "Exclusivamente en las carnes rojas",
+      "Como componente principal del almidón de la patata"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.10. ¿Qué función biológica destacada cumple la pentosa D-ribosa en el organismo?",
+    "opciones": [
+      "Actuar como principal reserva energética muscular",
+      "Formar parte estructural de los ácidos nucleicos (ARN) y de moléculas energéticas como el ATP",
+      "Emulsionar las grasas en el duodeno",
+      "Regular el pH del estómago"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.11. ¿Qué tipo de enlace químico une a dos monosacáridos para formar un disacárido?",
+    "opciones": [
+      "Enlace peptídico",
+      "Enlace éster fosfórico",
+      "Enlace glucosídico (u O-glucosídico)",
+      "Puente disulfuro"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.12. ¿Por qué monosacáridos está formada la sacarosa (azúcar de mesa)?",
+    "opciones": [
+      "Glucosa + glucosa",
+      "Galactosa + glucosa",
+      "Fructosa + fructosa",
+      "Glucosa + fructosa"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.13. ¿Qué dos monosacáridos constituyen el disacárido lactosa?",
+    "opciones": [
+      "Galactosa y glucosa",
+      "Glucosa y fructosa",
+      "Glucosa y glucosa",
+      "Fructosa y galactosa"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.14. ¿Cómo está compuesta la maltosa y dónde aparece habitualmente?",
+    "opciones": [
+      "Por glucosa y fructosa; aparece en la caña de azúcar",
+      "Por dos moléculas de glucosa; aparece en cereales germinados (malta) y como producto intermedio de la digestión del almidón",
+      "Por galactosa y glucosa; aparece en la leche materna",
+      "Por ribosa y glucosa; aparece en las verduras de hoja verde"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.15. ¿Qué grupo de hidratos de carbono incluye a las maltodextrinas, la maltotriosa y la rafinosa?",
+    "opciones": [
+      "Monosacáridos",
+      "Disacáridos",
+      "Oligosacáridos",
+      "Polisacáridos digeribles"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.16. ¿Por qué oligosacáridos presentes en las legumbres como la rafinosa y la estaquiosa suelen producir gases (flatulencia)?",
+    "opciones": [
+      "Porque se absorben demasiado rápido en el estómago",
+      "Porque reaccionan con el agua en la boca",
+      "Porque inhiben la secreción de bilis",
+      "Porque el ser humano carece de la enzima alfa-galactosidasa para digerirlos y llegan intactos al colon, donde son fermentados por la microbiota"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.17. ¿Cuáles son los dos principales polisacáridos digeribles en la nutrición humana?",
+    "opciones": [
+      "Almidón y glucógeno",
+      "Celulosa y pectina",
+      "Gomas y mucílagos",
+      "Sacarosa y lactosa"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.18. ¿Qué dos polímeros de glucosa componen el almidón, principal polisacárido de reserva vegetal?",
+    "opciones": [
+      "Celulosa y lignina",
+      "Amilosa (cadena lineal) y amilopectina (cadena ramificada)",
+      "Glucógeno y quitina",
+      "Sacarosa y maltotriosa"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.19. ¿Qué alimentos constituyen las principales fuentes dietéticas de almidón?",
+    "opciones": [
+      "Aceites vegetales, mantequilla y aguacate",
+      "Carnes, pescados y huevos",
+      "Cereales (arroz, trigo, maíz, avena), tubérculos (patata, boniato) y legumbres",
+      "Agua mineral, café e infusiones"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.20. ¿Qué es el almidón resistente?",
+    "opciones": [
+      "Un tipo de almidón que aporta 9 kcal por gramo",
+      "Un almidón artificial prohibido en la Unión Europea",
+      "El almidón que se digiere completamente en la boca",
+      "La fracción del almidón que escapa a la digestión en el intestino delgado y llega al colon, comportándose de forma similar a la fibra fermentable"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.21. ¿En qué dos órganos o tejidos del cuerpo humano se almacena principalmente el glucógeno?",
+    "opciones": [
+      "Hígado y músculo esquelético",
+      "Tejido adiposo y páncreas",
+      "Pulmones y riñones",
+      "Piel y médula ósea"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.22. ¿Qué diferencia funcional existe entre el glucógeno hepático y el glucógeno muscular?",
+    "opciones": [
+      "El glucógeno muscular regula la glucemia en sangre y el hepático solo sirve para el movimiento",
+      "El glucógeno hepático mantiene los niveles de glucosa en sangre (glucemia) entre comidas, mientras que el muscular se utiliza exclusivamente como energía para el propio músculo",
+      "El glucógeno hepático no se puede degradar durante el ayuno",
+      "Ambos se excretan intactos por la orina tras el ejercicio"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.23. ¿Por qué el aporte dietético de glucógeno a través del consumo de carne suele ser prácticamente nulo?",
+    "opciones": [
+      "Porque los animales no sintetizan glucógeno",
+      "Porque el glucógeno se evapora al lavar la carne",
+      "Porque tras el sacrificio del animal el glucógeno muscular se degrada rápidamente a ácido láctico",
+      "Porque el glucógeno es insoluble y queda retenido en los huesos"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.24. ¿Qué son los polialcoholes o polioles (como sorbitol, xilitol, manitol o maltitol) y cuál es su uso principal en la industria alimentaria?",
+    "opciones": [
+      "Bebidas alcohólicas destiladas de alta graduación",
+      "Ácidos grasos saturados empleados para freír",
+      "Proteínas vegetales utilizadas como espesantes cárnicos",
+      "Derivados de hidratos de carbono que suelen utilizarse en alimentos como sustitutos del azúcar (edulcorantes)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.25. ¿En qué productos comerciales es habitual encontrar polialcoholes (polioles)?",
+    "opciones": [
+      "Yogures, gomas de mascar (chicles), frutas enlatadas, productos horneados, bebidas y productos dietéticos «sin azúcar»",
+      "Aceite de oliva virgen extra y sal marina",
+      "Carnes frescas sin procesar y huevos",
+      "Legumbres secas y arroz integral crudo"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.26. ¿Qué ventajas y posibles inconvenientes presenta el consumo de polialcoholes frente a la sacarosa?",
+    "opciones": [
+      "Aportan 9 kcal/g y provocan caries dental inmediata",
+      "Aportan menos calorías (~2,4 kcal/g), producen menor respuesta glucémica y no son cariogénicos, pero en exceso pueden causar gases y efecto laxante",
+      "No se absorben nunca ni se fermentan en el colon",
+      "Aumentan drásticamente la glucemia posprandial más que la glucosa pura"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.27. ¿Cómo se define la fibra dietética?",
+    "opciones": [
+      "El conjunto de proteínas fibrosas de la carne animal",
+      "Los azúcares simples presentes en los zumos de fruta",
+      "La parte comestible de las plantas o hidratos de carbono análogos resistentes a la digestión y absorción en el intestino delgado humano, con fermentación total o parcial en el intestino grueso",
+      "Cualquier sustancia soluble en grasas que aporta 9 kcal/g"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.28. En la clasificación de los hidratos de carbono por estructura química, ¿qué ejemplos corresponden a polisacáridos no digeribles (fibra)?",
+    "opciones": [
+      "Glucosa, fructosa y galactosa",
+      "Almidón y glucógeno",
+      "Sacarosa, maltosa y lactosa",
+      "Celulosa, mucílagos y gomas (además de pectinas y hemicelulosas)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.29. ¿Qué componentes predominan en la fibra soluble (fermentable)?",
+    "opciones": [
+      "Pectinas, gomas, mucílagos, beta-glucanos e inulina",
+      "Lignina y celulosa exclusivamente",
+      "Glucógeno y amilosa",
+      "Colágeno y elastina"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.30. ¿Qué componentes caracterizan principalmente a la fibra insoluble (poco fermentable)?",
+    "opciones": [
+      "Fructosa y galactosa",
+      "Celulosa, parte de las hemicelulosas y lignina",
+      "Pectinas y mucílagos exclusivamente",
+      "Maltodextrinas y sacarosa"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.31. ¿Qué propiedad fisicoquímica y efecto principal caracteriza a la fibra soluble en el tracto gastrointestinal?",
+    "opciones": [
+      "Acelera el vaciamiento gástrico y eleva bruscamente la glucosa en sangre",
+      "No interactúa con el agua ni con la microbiota intestinal",
+      "Forma geles viscosos en contacto con el agua, retrasa el vaciamiento gástrico, atenúa la absorción de glucosa y colesterol y es altamente fermentada por la microbiota",
+      "Se absorbe intacta en el duodeno pasando directamente a la sangre"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.32. ¿Cuál es el efecto fisiológico más característico de la fibra insoluble?",
+    "opciones": [
+      "Reducir el volumen fecal y frenar el peristaltismo",
+      "Sustituir la función de la insulina pancreática",
+      "Elevar los niveles de colesterol LDL",
+      "Aumentar el volumen y el peso de las heces y acelerar el tránsito intestinal, ayudando a prevenir el estreñimiento"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.33. ¿Qué metabolitos beneficiosos produce la microbiota intestinal al fermentar la fibra dietética en el colon?",
+    "opciones": [
+      "Ácidos grasos de cadena corta (AGCC), como acetato, propionato y butirato",
+      "Ácidos grasos trans y colesterol libre",
+      "Aminoácidos esenciales y vitamina B12 en cantidades suficientes para la dieta",
+      "Urea y creatinina"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.34. ¿Por qué el butirato generado en la fermentación colónica de la fibra es especialmente relevante para la salud intestinal?",
+    "opciones": [
+      "Porque destruye la barrera mucosa del colon",
+      "Porque actúa como fuente energética principal de las células del epitelio del colon (colonocitos) y ejerce un efecto antiinflamatorio y protector de la mucosa",
+      "Porque impide la absorción de agua en el intestino grueso",
+      "Porque convierte la celulosa en sacarosa"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.35. ¿Cuál es la recomendación habitual de ingesta diaria de fibra dietética para un adulto sano?",
+    "opciones": [
+      "Menos de 5 g al día",
+      "Entre 8 y 10 g al día",
+      "Entre 25 y 30 g al día (o aproximadamente 14 g por cada 1.000 kcal)",
+      "Más de 100 g al día obligatoriamente"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.36. ¿Qué inconveniente puede ocasionar una ingesta excesiva de fibra dietética (especialmente si no se acompaña de suficiente agua)?",
+    "opciones": [
+      "Aumento extremo de la absorción de hierro y calcio",
+      "Hiperglucemia aguda inmediata",
+      "Hipovitaminosis C por degradación enzimática",
+      "Distensión abdominal, flatulencia, obstrucción o estreñimiento por falta de hidratación y menor biodisponibilidad de ciertos minerales (como calcio, hierro o zinc)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.37. ¿Dónde comienza la digestión química del almidón y qué enzima la inicia?",
+    "opciones": [
+      "En la boca, gracias a la amilasa salival (ptialina)",
+      "En el estómago, gracias a la pepsina",
+      "En el intestino grueso, gracias a la lactasa",
+      "En el esófago, gracias a la lipasa lingual"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.38. ¿Dónde tiene lugar la mayor parte de la digestión de los hidratos de carbono digeribles y qué enzimas intervienen?",
+    "opciones": [
+      "En el estómago, por acción del ácido clorhídrico",
+      "En el intestino delgado, por acción de la amilasa pancreática y las disacaridasas del borde en cepillo (maltasa, sacarasa, lactasa)",
+      "En el colon, por acción exclusiva de la bilis",
+      "En el hígado, mediante la glucólisis"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.39. ¿En qué forma química deben encontrarse los hidratos de carbono para ser absorbidos a través de los enterocitos del intestino delgado?",
+    "opciones": [
+      "En forma de polisacáridos intactos",
+      "En forma de disacáridos completos",
+      "En forma de monosacáridos (glucosa, galactosa y fructosa)",
+      "En forma de ácidos grasos libres"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.40. ¿Qué mecanismo de transporte utilizan la glucosa y la galactosa frente a la fructosa para entrar al enterocito?",
+    "opciones": [
+      "Todas entran exclusivamente por ósmosis simple",
+      "La fructosa entra por transporte activo con sodio y la glucosa por difusión pasiva",
+      "Ninguna requiere proteínas transportadoras de membrana",
+      "Glucosa y galactosa entran por transporte activo secundario dependiente de sodio (SGLT1), mientras que la fructosa entra por difusión facilitada (GLUT5)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.41. ¿Cuál es la causa fisiológica de la intolerancia a la lactosa?",
+    "opciones": [
+      "Un déficit o ausencia de la enzima lactasa en el borde en cepillo del intestino delgado, lo que impide hidrolizar la lactosa en glucosa y galactosa",
+      "Una reacción alérgica mediada por inmunoglobulina E frente a la caseína",
+      "Un exceso de producción de amilasa salival",
+      "La incapacidad del hígado para almacenar glucógeno"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.42. ¿Qué hormonas pancreáticas son las principales encargadas de regular los niveles de glucosa en sangre (glucemia)?",
+    "opciones": [
+      "Adrenalina y melatonina",
+      "Insulina (hipoglucemiante) y glucagón (hiperglucemiante)",
+      "Tiroxina y calcitonina",
+      "Gastrina y secretina"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.43. ¿Cómo se denomina la ruta metabólica mediante la cual el organismo sintetiza glucosa nueva a partir de precursores no glucídicos (como aminoácidos, lactato o glicerol)?",
+    "opciones": [
+      "Glucólisis",
+      "Glucogenogénesis",
+      "Gluconeogénesis",
+      "Glucogenólisis"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.44. ¿Qué significa que los hidratos de carbono ejercen una función de «ahorro proteico»?",
+    "opciones": [
+      "Que los hidratos de carbono se transforman directamente en aminoácidos esenciales",
+      "Que impiden la digestión de las proteínas de la dieta",
+      "Que sustituyen a las proteínas en la formación de anticuerpos",
+      "Que un aporte suficiente de hidratos de carbono evita que el organismo tenga que degradar proteínas tisulares para obtener glucosa mediante gluconeogénesis"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.45. ¿En qué consiste la función anticetogénica de los hidratos de carbono?",
+    "opciones": [
+      "Un aporte mínimo de hidratos de carbono permite la oxidación completa de las grasas y evita la acumulación excesiva de cuerpos cetónicos en sangre",
+      "Bloquean por completo el uso de ácidos grasos como energía",
+      "Neutralizan el ácido clorhídrico en el estómago",
+      "Transforman el colesterol en glucógeno hepático"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.46. ¿Qué mide el Índice Glucémico (IG) de un alimento rico en hidratos de carbono?",
+    "opciones": [
+      "La cantidad total de gramos de azúcar que contiene por cada 100 g",
+      "La velocidad y magnitud con la que una cantidad estándar de hidratos de carbono (50 g) eleva la glucemia en comparación con un alimento de referencia (glucosa o pan blanco)",
+      "El porcentaje de fibra insoluble que contiene el alimento",
+      "El número total de kilocalorías del plato completo"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.47. ¿Qué diferencia a la Carga Glucémica (CG) del Índice Glucémico (IG)?",
+    "opciones": [
+      "La CG solo se aplica a las proteínas y el IG a los lípidos",
+      "Son exactamente el mismo parámetro con distinto nombre",
+      "La CG tiene en cuenta tanto el IG del alimento como la cantidad real de hidratos de carbono disponibles en la ración consumida: CG = (IG × g de HC disponibles) / 100",
+      "La CG siempre es un valor numérico superior al IG"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.48. ¿Cuál de los siguientes factores tiende a REDUCIR el índice glucémico de una comida?",
+    "opciones": [
+      "Triturar, moler finamente o sobrecocer los alimentos ricos en almidón",
+      "Consumir el alimento en forma de zumo sin pulpa en ayunas",
+      "Utilizar harinas refinadas y frutas muy maduras",
+      "La presencia de fibra soluble, grasas saludables y proteínas en la comida, así como una cocción «al dente» o el enfriado posterior del almidón"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.49. En una alimentación equilibrada, ¿qué tipo de hidratos de carbono deben predominar y cuál es la recomendación de la OMS respecto a los azúcares libres?",
+    "opciones": [
+      "Deben predominar los hidratos de carbono complejos (cereales integrales, legumbres, tubérculos, verduras) y los azúcares libres deben ser menos del 10% de la energía diaria (idealmente < 5%)",
+      "Deben predominar los azúcares libres (> 30%) para garantizar energía rápida",
+      "Deben eliminarse por completo todos los hidratos de carbono complejos",
+      "Los azúcares libres y los complejos deben repartirse al 50% cada uno"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 4",
+    "pregunta": "4.50. Según los estudios poblacionales en España (como el estudio ANIBES) y las guías actuales, ¿cuál es uno de los principales desequilibrios observados respecto al consumo de hidratos de carbono?",
+    "opciones": [
+      "Un consumo excesivo de fibra dietética muy por encima de 50 g/día",
+      "Un consumo insuficiente de hidratos de carbono complejos y fibra, junto con un consumo elevado de azúcares añadidos y productos ultraprocesados",
+      "La ausencia total de consumo de cereales refinados",
+      "Un aporte de hidratos de carbono superior al 75% de la energía total"
+    ],
+    "correcta": 1
   }
     
 
