@@ -2204,6 +2204,611 @@ const BBDD_PREGUNTAS = [
       "Un aporte de hidratos de carbono superior al 75% de la energía total"
     ],
     "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.1. En relación a los lípidos…",
+    "opciones": [
+      "Comúnmente son conocidos como “grasas”.",
+      "La mayor parte de estas macromoléculas tienen un carácter polar.",
+      "Las propiedades de los lípidos no dependen de los ácidos grasos que los componen.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.2. Los acilglicéridos son un ejemplo de lípidos…",
+    "opciones": [
+      "Insaponificables.",
+      "Saponificables complejos.",
+      "Saponificables simples.",
+      "Ninguna de las respuestas anteriores es correcta."
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.3. Se consideran ácidos grasos de cadena corta a aquellos que tienen hasta…",
+    "opciones": [
+      "14-22 carbonos.",
+      "6 carbonos.",
+      "8-12 carbonos.",
+      "10 carbonos."
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.4. En relación a la configuración cis y trans en ácidos grasos…",
+    "opciones": [
+      "En una alimentación equilibrada la mayoría de los lípidos insaturados tendrán la configuración cis.",
+      "Los ácidos grasos trans inhiben el alargamiento de algunos ácidos grasos esenciales como el ácido linoleico y el ácido α-linolénico.",
+      "En la naturaleza, los ácidos grasos generalmente tienen una configuración cis.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.5. La molécula compuesta por una molécula de glicerol unida por enlaces éster a tres ácidos grasos recibe el nombre de…",
+    "opciones": [
+      "Esfingolípido.",
+      "Triglicérido.",
+      "Colesterol.",
+      "Glicerolípido."
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.6. En el núcleo de las lipoproteínas se encuentran generalmente…",
+    "opciones": [
+      "Fosfolípidos.",
+      "Colesterol no esterificado.",
+      "Apoproteínas.",
+      "Los lípidos hidrófobos."
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.7. Las lipoproteínas de densidad intermedia o IDL…",
+    "opciones": [
+      "Son el grupo mayoritario de lipoproteínas.",
+      "Se cree que aproximadamente la mitad de las partículas de IDL son capturadas a nivel hepático.",
+      "Son transformaciones de las lipoproteínas de alta densidad o HDL.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.8. Los glicerofosfolípidos o fosfoglicéridos (fosfolípidos)…",
+    "opciones": [
+      "Se encuentran en las membranas celulares de bacterias y hongos.",
+      "Son ésteres de glicerina, dos ácidos grasos y un glúcido unido mediante uno de los grupos hidroxilos a la glicerina.",
+      "Son lípidos anfipáticos que se encuentran en todas las membranas celulares.",
+      "Ninguna de las respuestas anteriores es correcta."
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.9. En relación al colesterol…",
+    "opciones": [
+      "El hígado sintetiza colesterol (endógeno) y el resto lo aportan los alimentos (exógeno).",
+      "Es el lípido insaponificable del grupo de los esteroides.",
+      "Actúa de precursor de otras moléculas de gran importancia biológica como las hormonas sexuales y adrenales.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.10. Las grasas insaturadas se encuentran en…",
+    "opciones": [
+      "Pescados, mariscos, frutos secos, aguacate, aceite de oliva, girasol, algunos cereales y semillas.",
+      "Leche entera y derivados, manteca de cerdo, carnes, yema de huevo y embutidos.",
+      "Pasteles, galletas, bollería, productos de panadería, aperitivos industriales y otros productos fritos, pizzas industriales, etc.",
+      "Ninguna de las respuestas anteriores es correcta."
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.11. ¿Qué características químicas comunes comparten todos los lípidos a pesar de ser un grupo heterogéneo?",
+    "opciones": [
+      "Son solubles en agua e insolubles en disolventes orgánicos",
+      "Son insolubles en agua y solubles en disolventes orgánicos como éter, benceno o cloroformo",
+      "Están formados exclusivamente por nitrógeno y fósforo",
+      "Todos poseen enlaces peptídicos en su estructura"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.12. ¿Qué significa que una molécula lipídica, como un fosfolípido de membrana, tenga carácter anfipático?",
+    "opciones": [
+      "Que es completamente hidrofóbica y rechaza cualquier disolvente",
+      "Que solo se disuelve en agua caliente",
+      "Que presenta una parte apolar (hidrofóbica) y otra parte polar (hidrofílica)",
+      "Que carece de átomos de carbono e hidrógeno"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.13. ¿Cómo influye el aumento del número de átomos de carbono (longitud de la cadena) en las propiedades de un ácido graso?",
+    "opciones": [
+      "Disminuye su punto de fusión y reduce la energía que aporta",
+      "Lo convierte en completamente soluble en agua",
+      "Elimina las fuerzas de atracción intermolecular",
+      "Eleva su punto de fusión por las fuerzas de atracción intermolecular y aporta más energía al metabolizarse"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.14. Dentro de la clasificación de los lípidos saponificables simples, ¿qué dos grupos se incluyen?",
+    "opciones": [
+      "Glicéridos (aceites y grasas) y céridos (ceras)",
+      "Glicerolípidos y esfingolípidos",
+      "Esteroides y terpenos",
+      "Prostaglandinas y leucotrienos"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.15. ¿Qué dos grandes grupos forman los lípidos saponificables complejos?",
+    "opciones": [
+      "Glicéridos y céridos",
+      "Glicerolípidos (fosfolípidos) y esfingolípidos (esfingomielinas y esfingoglucolípidos)",
+      "Isoprenoides y esteroides",
+      "Eicosanoides y ácidos biliares"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.16. ¿Cuáles son los tres grupos que componen los lípidos insaponificables?",
+    "opciones": [
+      "Ácidos grasos, glicéridos y céridos",
+      "Fosfolípidos, cerebrósidos y gangliósidos",
+      "Isoprenoides o terpenos, esteroides y eicosanoides",
+      "Triglicéridos, diglicéridos y monoglicéridos"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.17. ¿Qué característica química define a los lípidos insaponificables?",
+    "opciones": [
+      "Están formados por tres ácidos grasos unidos a glicerol",
+      "Siempre contienen fósforo y nitrógeno",
+      "Son exclusivamente de origen industrial",
+      "No suelen presentar ácidos grasos ni enlaces éster, por lo que no logran hidrolizarse"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.18. Según su origen general, ¿cómo suelen presentarse los lípidos animales frente a los vegetales a temperatura ambiente?",
+    "opciones": [
+      "Los animales suelen ser sólidos (sebos o mantecas) y los vegetales suelen ser líquidos (aceites)",
+      "Los animales son siempre líquidos y los vegetales siempre sólidos",
+      "Ambos son siempre gaseosos a temperatura ambiente",
+      "Solo los de origen industrial pueden ser líquidos"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.19. ¿Qué rasgo estructural caracteriza habitualmente a los ácidos grasos (AG)?",
+    "opciones": [
+      "Son anillos aromáticos con número impar de carbonos",
+      "Son moléculas con cadena hidrocarbonada lineal que presentan normalmente un número par de átomos de carbono",
+      "Son polímeros de glucosa unidos por enlaces O-glucosídicos",
+      "No forman parte ni de triglicéridos ni de fosfolípidos"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.20. Según el número de átomos de carbono, ¿qué rango corresponde a los ácidos grasos de cadena media, larga y muy larga?",
+    "opciones": [
+      "Media: 2-4 C; Larga: 6-10 C; Muy larga: 12 C",
+      "Media: 10-16 C; Larga: 18-24 C; Muy larga: > 30 C",
+      "Media: 8-12 C; Larga: 14-22 C; Muy larga: a partir de 22 C",
+      "Media: hasta 6 C; Larga: 8-12 C; Muy larga: 14-18 C"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.21. ¿Cuál de los siguientes grupos corresponde exclusivamente a ácidos grasos saturados (AGS)?",
+    "opciones": [
+      "Ácido oleico, linoleico y linolénico",
+      "Ácido araquidónico, EPA y DHA",
+      "Ácido palmitoleico y oleico",
+      "Ácido palmítico (C16:0), ácido esteárico y ácido araquídico"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.22. ¿Cómo se diferencian los ácidos grasos monoinsaturados (AGM) de los poliinsaturados (AGP)?",
+    "opciones": [
+      "Los AGM tienen un solo doble enlace (ej. ácido oleico C18:1) y los AGP tienen dos o más dobles enlaces (ej. ácido linoleico C18:2)",
+      "Los AGM no tienen dobles enlaces y los AGP tienen uno solo",
+      "Los AGM solo existen en animales y los AGP solo en minerales",
+      "Los AGP tienen siempre configuración trans en la naturaleza"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.23. ¿Cuáles son los dos ácidos grasos poliinsaturados esenciales que deben incorporarse obligatoriamente a través de la dieta?",
+    "opciones": [
+      "Ácido palmítico (C16:0) y ácido esteárico (C18:0)",
+      "Ácido linoleico (C18:2 n-6) y ácido alfa-linolénico (C18:3 n-3)",
+      "Ácido oleico (C18:1) y ácido palmitoleico",
+      "Ácido araquídico y ácido butírico"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.24. ¿Qué ácidos grasos importantes puede sintetizar nuestro organismo a partir de los ácidos grasos esenciales linoleico y alfa-linolénico?",
+    "opciones": [
+      "Ácido palmítico y ácido esteárico",
+      "Celulosa y almidón",
+      "Ácido araquidónico (a partir del linoleico), así como EPA (C20:5 n-3) y DHA (C22:6 n-3)",
+      "Colesterol y vitamina D directamente"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.25. ¿Qué describe la configuración cis frente a la configuración trans en un ácido graso insaturado?",
+    "opciones": [
+      "El número total de átomos de carbono de la cadena",
+      "La presencia o ausencia de un grupo fosfato",
+      "El peso molecular del glicerol unido al ácido graso",
+      "La orientación de los átomos de hidrógeno respecto al doble enlace: cis = en el mismo lado (forma doblada) y trans = en el lado opuesto (forma recta)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.26. ¿Qué proceso tecnológico e industrial se utiliza para transformar ácidos grasos insaturados cis en grasas parcialmente saturadas con configuración trans?",
+    "opciones": [
+      "La hidrogenación (añadiendo hidrógeno y aplicando tratamiento térmico intenso)",
+      "La pasteurización en frío",
+      "La fermentación láctica",
+      "La liofilización al vacío"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.27. ¿Cómo se forman los ácidos grasos trans de origen natural presentes en la leche, mantequilla o carne de rumiantes?",
+    "opciones": [
+      "Por fritura industrial a altas temperaturas",
+      "Por hidrogenación natural debido a la fermentación bacteriana en el compartimento gástrico de los rumiantes",
+      "Por exposición directa a la luz solar",
+      "Por oxidación espontánea de las proteínas musculares"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.28. ¿A qué problemas de salud se asocia un consumo elevado de ácidos grasos trans?",
+    "opciones": [
+      "Aumentan el colesterol HDL y protegen frente a la aterogénesis",
+      "Mejoran la sensibilidad a la insulina y previenen alergias",
+      "Aumento del riesgo de enfermedades cardiovasculares, diabetes mellitus tipo 2, síndrome metabólico, alteración del perfil lipídico, algunas alergias y cáncer",
+      "Únicamente a una ligera pérdida de vitamina C"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.29. ¿Por qué los ácidos grasos son moléculas tan energéticas en comparación con los glúcidos?",
+    "opciones": [
+      "Porque contienen mayor cantidad de oxígeno que de hidrógeno",
+      "Porque se absorben sin pasar por el intestino",
+      "Porque contienen enlaces peptídicos de alta energía",
+      "Porque su elevado contenido en hidrógenos permite que se oxiden en mayor medida que los glúcidos y otros compuestos menos reducidos"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.30. ¿Por qué los triglicéridos de cadena media (con ácidos grasos de longitud máxima de 12 carbonos) se utilizan en fórmulas enterales para personas con alteraciones gastrointestinales?",
+    "opciones": [
+      "Porque no necesitan ser hidrolizados y pueden absorberse y pasar directamente al hígado para ser oxidados",
+      "Porque aportan 0 kcal por gramo",
+      "Porque se transforman en fibra insoluble en el estómago",
+      "Porque solo se transportan mediante quilomicrones de gran tamaño"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.31. Además de su papel energético, ¿qué otras funciones desempeñan los triglicéridos en la alimentación?",
+    "opciones": [
+      "Impiden la absorción de vitaminas liposolubles",
+      "Mejoran la palatabilidad de los alimentos y contribuyen a aumentar la sensación de saciedad",
+      "Actúan como enzimas catalizadoras en el plasma",
+      "Sustituyen la función estructural de los aminoácidos esenciales"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.32. ¿Qué dos tipos de moléculas forman las lipoproteínas encargadas de transportar los lípidos en sangre?",
+    "opciones": [
+      "Glucosa y ácidos nucleicos",
+      "Vitaminas hidrosolubles y minerales",
+      "Proteínas denominadas apoproteínas (Apo, sintetizadas principalmente en el hígado) y lípidos (TG de cadena larga, fosfolípidos, colesterol esterificado y no esterificado)",
+      "Exclusivamente triglicéridos de cadena corta y agua"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.33. ¿Qué enzima y receptores hepáticos determinan el catabolismo de los quilomicrones (QM) y las VLDL?",
+    "opciones": [
+      "La amilasa pancreática y los transportadores GLUT5",
+      "La pepsina gástrica y el factor intrínseco",
+      "La lactasa intestinal y los canales SGLT1",
+      "La lipoproteína lipasa (LPL) y los receptores hepáticos RLDL y LRP-1"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.34. ¿Cuál es el orden correcto de las principales lipoproteínas de MAYOR a MENOR tamaño (y de menor a mayor densidad)?",
+    "opciones": [
+      "Quilomicrones (QM) > VLDL > IDL > LDL > HDL",
+      "HDL > LDL > IDL > VLDL > Quilomicrones (QM)",
+      "LDL > HDL > VLDL > Quilomicrones (QM) > IDL",
+      "VLDL > Quilomicrones (QM) > HDL > LDL > IDL"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.35. ¿Dónde se forman los quilomicrones (QM) y cuál es su función principal?",
+    "opciones": [
+      "Se forman en el hígado para transportar colesterol hacia la bilis",
+      "Se forman en la mucosa intestinal y transportan triglicéridos exógenos (de la dieta), fosfolípidos, colesterol y apoproteínas a los tejidos",
+      "Se forman en el tejido adiposo para eliminar ácidos grasos por la orina",
+      "Se forman en los glóbulos rojos para transportar oxígeno"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.36. ¿Qué diferencia a las VLDL de los quilomicrones en cuanto al origen de los triglicéridos que transportan?",
+    "opciones": [
+      "Las VLDL transportan triglicéridos exógenos del intestino y los QM transportan triglicéridos endógenos",
+      "Las VLDL no transportan triglicéridos, solo vitamina K",
+      "Las VLDL se forman en el hígado y transportan triglicéridos de origen endógeno hacia el tejido muscular y adiposo",
+      "Ambos se sintetizan exclusivamente en el páncreas"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.37. ¿Por qué las lipoproteínas de baja densidad (LDL) se conocen popularmente como «colesterol malo»?",
+    "opciones": [
+      "Porque recogen el colesterol de las arterias y lo eliminan por la bilis",
+      "Porque tienen una vida media de solo unos segundos",
+      "Porque impiden la oxidación de otros lípidos",
+      "Porque transportan colesterol a los tejidos, tienen vida media larga, se oxidan con facilidad y presentan gran capacidad aterogénica al acumularse en las arterias"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.38. ¿Qué funciones protectoras caracterizan a las lipoproteínas de alta densidad (HDL o «colesterol bueno»)?",
+    "opciones": [
+      "Realizan el «transporte reverso» del colesterol desde los tejidos al hígado para su eliminación biliar, inhiben la oxidación de LDL y tienen capacidad antiinflamatoria y antitrombótica",
+      "Depositan triglicéridos exógenos directamente en las paredes arteriales",
+      "Favorecen la formación de placas de ateroma y trombos",
+      "Se convierten en quilomicrones tras pasar por el hígado"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.39. ¿Qué ácido graso monoinsaturado contribuye a elevar la concentración plasmática de colesterol HDL?",
+    "opciones": [
+      "Ácido palmítico",
+      "Ácido oleico",
+      "Ácido elaídico (trans)",
+      "Ácido esteárico"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.40. ¿Qué rasgo singular distingue a la lipoproteína(a) o Lp(a) del resto de lipoproteínas?",
+    "opciones": [
+      "Es la lipoproteína más protectora frente al infarto",
+      "Carece completamente de apolipoproteínas",
+      "No se define por su densidad (similar a las LDL), sino por la presencia de apo(a), y su concentración se correlaciona directamente con el riesgo de aterotrombosis",
+      "Solo transporta ácidos grasos de cadena corta"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.41. Además de C, H y O, ¿qué otros elementos o moléculas pueden contener los lípidos complejos?",
+    "opciones": [
+      "Únicamente sodio y cloro",
+      "Exclusivamente hierro y calcio",
+      "Solo agua y dióxido de carbono",
+      "Nitrógeno, azufre, fósforo u otras moléculas como glúcidos"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.42. ¿Qué tipos de moléculas componen un glicerolípido y qué dos subgrupos origina?",
+    "opciones": [
+      "Una molécula de glicerina esterificada a dos ácidos grasos y a un grupo glúcido (gliceroglucolípidos) o un grupo fosfato (glicerofosfolípidos)",
+      "Una molécula de colesterol unida a tres aminoácidos",
+      "Tres moléculas de glicerina unidas a un solo ácido graso",
+      "Un anillo de ciclopentano unido a dos pentosas"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.43. Dentro de los esfingolípidos, ¿qué funciones desempeñan los esfingoglucolípidos (cerebrósidos y gangliósidos)?",
+    "opciones": [
+      "Almacenamiento energético masivo en el tejido adiposo",
+      "Reconocimiento de superficies celulares (forman el glucocálix junto a glucoproteínas), especificidad tisular y de grupo sanguíneo, y transmisión del impulso nervioso",
+      "Emulsión de grasas en el duodeno",
+      "Transporte de triglicéridos desde el hígado al músculo"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.44. ¿Qué ejemplos de sustancias importantes para el ser humano pertenecen al grupo de los terpenos o isoprenoides (derivados del isopreno)?",
+    "opciones": [
+      "Triglicéridos, fosfolípidos y esfingomielinas",
+      "Ácidos biliares y hormonas sexuales exclusivamente",
+      "Vitaminas A, K y E, carotenos, limoneno (cítricos), beta-cariofileno (aroma especiado) y linalool (lavanda)",
+      "Prostaglandinas, tromboxanos y leucotrienos"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.45. ¿Qué son las prostaglandinas y a qué grupo de lípidos insaponificables pertenecen?",
+    "opciones": [
+      "Lípidos simples formados por 6 carbonos del grupo de los céridos",
+      "Esteroles vegetales exclusivos del aceite de oliva",
+      "Glicerolípidos que contienen un grupo fosfato",
+      "Sustancias lipídicas mediadoras derivadas de ácidos grasos de 20 carbonos con un anillo de ciclopentano, pertenecientes al grupo de los eicosanoides (junto a tromboxanos y leucotrienos/prostaciclinas)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.46. ¿A qué grupo de lípidos insaponificables pertenecen los fitoesteroles y las hormonas esteroideas?",
+    "opciones": [
+      "Esteroides",
+      "Terpenos o isoprenoides",
+      "Eicosanoides",
+      "Céridos"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.47. En el caso práctico sobre prevención de la aterogénesis, ¿qué alimentos son los MÁS aconsejados para reducir el c-LDL y triglicéridos o elevar el c-HDL?",
+    "opciones": [
+      "Embutidos, bollería industrial, salsas comerciales y snacks",
+      "Alimentos ricos en ácidos grasos monoinsaturados (aceite de oliva) y poliinsaturados (frutos secos, pescados, aceite de girasol)",
+      "Manteca de cerdo, quesos curados grasos y aceites de palma",
+      "Margarinas con grasas parcialmente hidrogenadas"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.48. ¿Por qué la industria alimentaria utiliza con frecuencia grasas saturadas (incluyendo vegetales como aceite de palma o manteca de cacao)?",
+    "opciones": [
+      "Porque son siempre líquidas a cualquier temperatura",
+      "Porque reducen drásticamente el colesterol LDL",
+      "Porque son más estables, resistentes a la oxidación (conservan mejor sabor y olor) y ofrecen alta palatabilidad",
+      "Porque aportan solo 2 kcal por gramo"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.49. ¿Cuáles son las principales fuentes alimentarias de ácidos grasos poliinsaturados omega-3?",
+    "opciones": [
+      "Mantequilla, embutidos y carnes rojas",
+      "Bollería industrial y aceite de palma",
+      "Azúcar refinado y harinas blancas",
+      "Semillas y aceites de semillas, nueces, pescado azul, aceite de pescado y leche materna"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.50. Según la tabla de recomendaciones dietéticas del Tema 5, ¿qué porcentaje del valor calórico total (VCT) deben aportar los lípidos totales y cuál es el límite para las grasas saturadas?",
+    "opciones": [
+      "Lípidos totales: 30-35% del VCT; Grasas saturadas: menos del 10% (generalmente 6-10%)",
+      "Lípidos totales: 10-15% del VCT; Grasas saturadas: 20-25%",
+      "Lípidos totales: 50-55% del VCT; Grasas saturadas: 15-20%",
+      "Lípidos totales: menos del 10% del VCT; Grasas saturadas: 0%"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.51. Según las recomendaciones dietéticas para grasas insaturadas del Tema 5, ¿qué porcentajes del VCT corresponden a ácidos grasos monoinsaturados (AGM) y poliinsaturados (AGP)?",
+    "opciones": [
+      "Monoinsaturados: 5-8%; Poliinsaturados: 20-25%",
+      "Monoinsaturados: 15-20% (sobre todo de aceite de oliva); Poliinsaturados: 6-11%",
+      "Monoinsaturados: menos del 5%; Poliinsaturados: más del 30%",
+      "Monoinsaturados: 10%; Poliinsaturados: 1%"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.52. ¿Qué recomendaciones específicas se establecen para omega-3 (alfa-linolénico), omega-6 (linoleico), EPA+DHA y la relación ω6/ω3?",
+    "opciones": [
+      "ω3: 20 g/día; ω6: 2 g/día; EPA+DHA: 5 g/día; relación ω6/ω3: 1/10",
+      "ω3: 10 g/día; ω6: 2 g/día; EPA+DHA: 25 mg/día; relación ω6/ω3: 20/1",
+      "ω3 alfa-linolénico: 2 g/día (0,5-2% VCT); ω6 linoleico: 10 g/día (2,5-9% VCT); EPA+DHA: 250 mg/día; relación ω6/ω3: 4/1 - 5/1",
+      "No existe ninguna recomendación cuantitativa para ω3 ni para EPA+DHA"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.53. ¿Cuál es el límite máximo recomendado para el consumo de grasas trans y de colesterol dietético según la tabla del Tema 5?",
+    "opciones": [
+      "Grasas trans: < 10% del VCT; Colesterol: < 1.000 mg/día",
+      "Grasas trans: < 5% del VCT; Colesterol: < 600 mg/día",
+      "Grasas trans: < 15 g/día; Colesterol: < 50 mg/día",
+      "Grasas trans: evitarlas o < 1% del VCT (< 3 g/día); Colesterol: < 300 mg/día (100 mg/1.000 kcal)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.54. ¿Qué consecuencias negativas puede provocar una dieta MUY DEFICITARIA en grasas?",
+    "opciones": [
+      "Disminución de los niveles de energía, reducción de la capacidad física, aumento de la degradación proteica y carencia de nutrientes",
+      "Aumento exclusivo de las reservas de glucógeno hepático",
+      "Elevación saludable de las vitaminas liposolubles A, D, E y K",
+      "Aumento inmediato de la masa muscular sin necesidad de ejercicio"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 5",
+    "pregunta": "5.55. ¿Con qué patologías se relaciona el consumo EXCESIVO de grasas en la dieta?",
+    "opciones": [
+      "Únicamente con el déficit de hierro y la anemia ferropénica",
+      "Con la obesidad, el síndrome metabólico, la aterogénesis y algunos tipos de cáncer",
+      "Exclusivamente con la intolerancia a la lactosa",
+      "Con el aumento de la fibrinólisis protectora"
+    ],
+    "correcta": 1
   }
     
 
