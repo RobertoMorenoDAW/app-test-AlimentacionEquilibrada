@@ -554,6 +554,556 @@ const BBDD_PREGUNTAS = [
       "Porque debe evitar siempre los alimentos de temporada"
     ],
     "correcta": 1
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.1. ¿A qué tipo de población van enfocados los valores nutricionales de referencia?",
+    "opciones": [
+      "Exclusivamente a pacientes hospitalizados con patologías crónicas",
+      "A personas sanas, teniendo un papel orientativo para los profesionales sanitarios",
+      "Únicamente a deportistas de alto rendimiento",
+      "A personas con malnutrición severa como objetivo terapéutico obligatorio"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.2. ¿Con qué nombre actualizado suele encontrarse el término «ingesta recomendada» (IR)?",
+    "opciones": [
+      "Ingestas dietéticas de referencia (IDR)",
+      "Índice de masa nutricional (IMN)",
+      "Cuota calórica obligatoria (CCO)",
+      "Balance metabólico basal (BMB)"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.3. ¿Según qué criterios se clasifican las cifras de Ingestas Recomendadas (IR) para evaluar una dieta?",
+    "opciones": [
+      "Solo según el peso corporal y la estatura",
+      "Únicamente por comunidad autónoma y nivel socioeconómico",
+      "Edad, sexo, actividad física y situación fisiológica o metabólica",
+      "Exclusivamente por el tipo de patología diagnosticada"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.4. Según el Reglamento (UE) Nº 1169/2011, ¿cuál es el valor energético de referencia diario para un adulto medio?",
+    "opciones": [
+      "6.200 kJ / 1.500 kcal",
+      "10.500 kJ / 2.500 kcal",
+      "7.500 kJ / 1.800 kcal",
+      "8.400 kJ / 2.000 kcal"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.5. Según la tabla de Ingestas de Referencia de adultos (Reglamento UE Nº 1169/2011), ¿cuál es la ingesta de referencia para la grasa total?",
+    "opciones": [
+      "70 g",
+      "20 g",
+      "50 g",
+      "90 g"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.6. Según el Reglamento (UE) Nº 1169/2011, ¿qué cantidad diaria se establece como ingesta de referencia para los ácidos grasos saturados?",
+    "opciones": [
+      "50 g",
+      "20 g",
+      "70 g",
+      "6 g"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.7. En el Reglamento (UE) Nº 1169/2011, ¿cuáles son las ingestas de referencia de hidratos de carbono y proteínas para un adulto medio?",
+    "opciones": [
+      "150 g de hidratos de carbono y 90 g de proteínas",
+      "300 g de hidratos de carbono y 70 g de proteínas",
+      "260 g de hidratos de carbono y 50 g de proteínas",
+      "200 g de hidratos de carbono y 40 g de proteínas"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.8. Según el Reglamento (UE) Nº 1169/2011, ¿cuál es la ingesta de referencia diaria para la sal en el etiquetado nutricional?",
+    "opciones": [
+      "2 g",
+      "10 g",
+      "12 g",
+      "6 g"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.9. ¿Qué concluyeron los expertos de la EFSA en 2021 respecto a los azúcares libres y añadidos?",
+    "opciones": [
+      "Que su ingesta debe ser lo más baja posible",
+      "Que deben representar al menos el 25% de la energía diaria",
+      "Que deben sustituir a los hidratos de carbono complejos",
+      "Que no requieren ningún límite en población adulta"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.10. ¿Qué diferencia existe entre las «ingestas recomendadas» y las «ingestas seguras recomendadas»?",
+    "opciones": [
+      "Las ingestas seguras recomendadas siempre son superiores a las ingestas recomendadas",
+      "Las ingestas seguras recomendadas previenen signos clínicos de deficiencia y son un valor inferior a las ingestas recomendadas",
+      "Ambas expresan exactamente la misma cifra en todas las tablas",
+      "Las ingestas recomendadas solo se aplican a vitaminas y las seguras solo a proteínas"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.11. ¿Por qué las IDR tienen un uso limitado para juzgar directamente la adecuación de la ingesta individual de una persona?",
+    "opciones": [
+      "Porque solo miden el contenido en agua de la dieta",
+      "Porque siempre están por debajo de las necesidades reales",
+      "Porque la cifra que muestran casi siempre es superior a la que realmente necesita la mayoría de la población",
+      "Porque están prohibidas en la consulta dietética"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.12. ¿Cómo se definen las Cantidades Diarias Recomendadas (CDR) aplicadas al etiquetado de alimentos?",
+    "opciones": [
+      "El peso máximo de un envase comercial permitido por la ley",
+      "La cantidad mínima de calorías para bajar de peso",
+      "El número de comidas diarias obligatorias en España",
+      "La cantidad de un nutriente que una persona sana debe ingerir al día a través de la dieta para mantener un buen estado de salud"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.13. ¿En qué unidades suelen expresarse habitualmente la energía, los macronutrientes y los micronutrientes en el etiquetado nutricional?",
+    "opciones": [
+      "Energía en kcal o kJ; macronutrientes en gramos (g); micronutrientes en miligramos (mg) o microgramos (μg)",
+      "Todos los nutrientes se expresan exclusivamente en kilogramos",
+      "Energía en gramos; macronutrientes en miligramos; micronutrientes en litros",
+      "Únicamente en porcentajes sin unidades de masa ni energía"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.14. ¿Cuál de los siguientes es un sistema complementario de etiquetado nutricional frontal diseñado para mejorar la comprensión del consumidor?",
+    "opciones": [
+      "El código de barras EAN-13",
+      "NutriScore, el semáforo nutricional, la cerradura o los octógonos de advertencia",
+      "El número de lote de fabricación",
+      "La fecha de consumo preferente"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.15. Según la tabla de CDR-VRN de vitaminas de la Unión Europea, ¿cuál es el valor de referencia para la vitamina C?",
+    "opciones": [
+      "20 mg",
+      "12 mg",
+      "80 mg",
+      "200 mg"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.16. Según la tabla de CDR-VRN de la Unión Europea, ¿cuál es el valor de referencia para la vitamina D?",
+    "opciones": [
+      "800 μg",
+      "50 μg",
+      "75 μg",
+      "5 μg"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.17. Según la tabla de CDR-VRN de la Unión Europea, ¿qué valor corresponde al ácido fólico y a la vitamina B12 respectivamente?",
+    "opciones": [
+      "200 μg de ácido fólico y 2,5 μg de vitamina B12",
+      "800 μg de ácido fólico y 12 μg de vitamina B12",
+      "50 μg de ácido fólico y 80 μg de vitamina B12",
+      "1,4 mg de ácido fólico y 16 mg de vitamina B12"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.18. ¿Qué precaución culinaria debe recomendarse para preservar la vitamina C de verduras como el pimiento o el brócoli?",
+    "opciones": [
+      "Hervirlos en abundante agua durante más de una hora",
+      "Evitar cocinarlos a temperaturas muy altas, durante mucho tiempo o en hervido, ya que la vitamina C se degrada",
+      "Freírlos a máxima temperatura para fijar la vitamina",
+      "Congelarlos y descongelarlos repetidas veces antes de hervirlos"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.19. ¿En qué niveles resulta fundamental aplicar la educación nutricional y alimentaria?",
+    "opciones": [
+      "Únicamente a nivel hospitalario",
+      "Solo a nivel individual en consulta privada",
+      "A nivel individual, grupal y comunitario",
+      "Exclusivamente en centros escolares de educación primaria"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.20. Según Mataix, J., ¿cuál de las siguientes funciones forma parte del papel del educador nutricional?",
+    "opciones": [
+      "Prescribir tratamientos quirúrgicos para la obesidad",
+      "Imponer una única dieta idéntica sin adaptar el discurso",
+      "Trabajar siempre de forma aislada sin otros profesionales sanitarios",
+      "Diseñar y ejecutar programas de educación nutricional, comunicar de forma adaptada y trabajar en equipo con otros profesionales de la salud"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.21. Según Mataix, J. (2002), ¿cuántas fases se distinguen al realizar estrategias de educación nutricional?",
+    "opciones": [
+      "Tres fases",
+      "Dos fases",
+      "Cinco fases",
+      "Siete fases"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.22. En las estrategias de educación nutricional de Mataix, J., ¿en qué consiste la Fase 1?",
+    "opciones": [
+      "Sancionar las conductas alimentarias inadecuadas",
+      "Conocer las preocupaciones de la población respecto a temas relacionados con la nutrición y alimentación",
+      "Evaluar la aceptación final de los nuevos hábitos",
+      "Publicar guías alimentarias internacionales"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.23. En el modelo de tres fases de educación nutricional de Mataix, J., ¿qué caracteriza a la Fase 2 y a la Fase 3?",
+    "opciones": [
+      "Fase 2 de diagnóstico clínico y Fase 3 de alta médica",
+      "Fase 2 de compra de alimentos y Fase 3 de cocinado",
+      "Fase 2 de incentivar y motivar a la población, y Fase 3 de aceptación y modificación de hábitos alimentarios",
+      "Fase 2 de restricción calórica y Fase 3 de suplementación"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.24. ¿Por qué se afirma que los objetivos nutricionales son provisionales?",
+    "opciones": [
+      "Porque caducan automáticamente cada mes",
+      "Porque solo se aplican durante las estaciones frías",
+      "Porque carecen de base científica",
+      "Porque dependen de la evidencia científica y están sometidos a revisiones y adaptaciones"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.25. ¿Qué cuatro determinantes del estado de salud establece el modelo de Marc Lalonde?",
+    "opciones": [
+      "Biología humana, medioambiente, estilos y hábitos de vida, y sistema sanitario",
+      "Edad, peso, talla y perímetro abdominal",
+      "Hidratos de carbono, proteínas, lípidos y agua",
+      "Genética, salario, clima y horas de sueño"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.26. ¿Qué son las guías alimentarias o guías dietéticas?",
+    "opciones": [
+      "Recetarios comerciales elaborados por la industria alimentaria",
+      "Herramientas utilizadas por profesionales y autoridades sanitarias para traducir los objetivos nutricionales y mejorar la alimentación y el estilo de vida de la población",
+      "Listados obligatorios de precios máximos de alimentos básicos",
+      "Tablas químicas destinadas exclusivamente a laboratorios"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.27. ¿En qué año diseñó el Departamento de Agricultura de EE. UU. su guía en pirámide y en qué año publicó la SENC la primera pirámide en España?",
+    "opciones": [
+      "EE. UU. en 1975 y España en 1980",
+      "EE. UU. en 2005 y España en 2018",
+      "EE. UU. en 1991 y España en 1995",
+      "EE. UU. en 1985 y España en 2000"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.28. Según las recomendaciones de la OMS sobre alimentación saludable, ¿cuál es la ingesta mínima diaria recomendada de frutas, verduras y hortalizas?",
+    "opciones": [
+      "Al menos 100 g o 1 ración al día",
+      "Al menos 200 g o 2 raciones al día",
+      "Al menos 800 g o 10 raciones al día",
+      "Al menos 400 g o 5 raciones al día"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.29. Según las recomendaciones de la OMS, ¿qué límite se establece para los azúcares libres y añadidos en la dieta?",
+    "opciones": [
+      "Menos del 10% de la ingesta calórica total (con mayores beneficios si es menor del 5%)",
+      "Entre el 15% y el 20% de la ingesta calórica total",
+      "Exactamente 90 g diarios obligatorios",
+      "Menos del 25% de la ingesta calórica total"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.30. Según la OMS, ¿cuál es el límite máximo diario recomendado de sal y de sodio?",
+    "opciones": [
+      "Menos de 10 g de sal y menos de 5 g de sodio",
+      "Menos de 5 g de sal diarios y menos de 2 g de sodio diarios",
+      "Menos de 8 g de sal y menos de 4 g de sodio",
+      "Menos de 2 g de sal y menos de 5 g de sodio"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.31. ¿Qué entidad española elaboró la Pirámide de la Alimentación Saludable actualizada en 2018 junto con la Pirámide de la Hidratación Saludable?",
+    "opciones": [
+      "La Organización Mundial de la Salud (OMS)",
+      "La Unión Vegetariana Española (UVE)",
+      "La Sociedad Española de Nutrición Comunitaria (SENC)",
+      "El Instituto Flamenco de Vida Saludable"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.32. En la base de la Pirámide de la Alimentación Saludable de la SENC 2018, ¿qué elementos de estilo de vida saludable se incluyen?",
+    "opciones": [
+      "Bollería industrial, embutidos y bebidas fermentadas",
+      "Suplementos dietéticos y comida rápida",
+      "Únicamente cereales refinados y patatas",
+      "Actividad física diaria (60 minutos), equilibrio emocional, balance energético, técnicas culinarias saludables y consumo de agua (4-6 vasos al día)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.33. En la Pirámide de la Hidratación Saludable de la SENC 2018, ¿qué bebidas ocupan la base de consumo diario prioritario?",
+    "opciones": [
+      "Aguas minerales, aguas de manantial o de grifo de bajo contenido salino",
+      "Zumos comerciales y refrescos azucarados",
+      "Bebidas alcohólicas fermentadas de baja graduación",
+      "Bebidas energéticas para deportistas"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.34. A nivel general, ¿cómo suelen distribuirse los alimentos en las pirámides de alimentación saludable tradicionales?",
+    "opciones": [
+      "Consumo diario en la cúspide y consumo ocasional en la base",
+      "Consumo diario en la base, consumo semanal en el tramo intermedio y consumo ocasional o a evitar en la cúspide",
+      "Ordenados exclusivamente por orden alfabético",
+      "Ordenados según su precio de mercado"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.35. ¿Qué grupos de alimentos ocupan la base de la Pirámide de la Alimentación Saludable Australiana?",
+    "opciones": [
+      "Cereales refinados y derivados lácteos",
+      "Carnes magras, pescados y huevos",
+      "Verduras, hortalizas, frutas y legumbres",
+      "Aceite de oliva virgen, frutos secos y pescado azul"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.36. ¿Qué característica destaca de la cúspide y advertencias de la Pirámide Australiana respecto a otras pirámides?",
+    "opciones": [
+      "Incluye bollería y bebidas alcohólicas en la cúspide",
+      "Prohíbe el uso de hierbas aromáticas y especias",
+      "Sitúa las carnes procesadas como alimento diario",
+      "Sitúa las grasas saludables en la cúspide, no incluye bollería ni alcohol y advierte limitar la sal y el azúcar añadido"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.37. ¿Qué rasgo gráfico caracteriza al Triángulo Belga desarrollado por el Instituto Flamenco de Vida Saludable?",
+    "opciones": [
+      "Es un triángulo invertido con los alimentos más recomendados en la parte superior más grande y un círculo rojo aparte para ultraprocesados y alcohol",
+      "Es un círculo dividido en cuatro cuadrantes iguales",
+      "Es una pirámide clásica con el alcohol en la base",
+      "Es una tabla numérica sin representaciones visuales"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.38. Además de priorizar frutas, verduras, aceite de oliva y cereales integrales en su base, ¿qué otros aspectos suma la Pirámide de la Dieta Mediterránea?",
+    "opciones": [
+      "El consumo diario de suplementos vitamínicos",
+      "La convivencia, el descanso adecuado, la actividad física, la biodiversidad y los productos locales y de temporada",
+      "La eliminación total de las legumbres y los frutos secos",
+      "El consumo exclusivo de alimentos crudos"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.39. ¿Dentro de qué programa se enmarca la Pirámide NAOS y cuál es su objetivo principal?",
+    "opciones": [
+      "Dentro del programa EuroFir, para estudiar alimentos europeos",
+      "Dentro del programa UVE, para promover dietas veganas",
+      "Dentro del programa Perseo (AECOSAN), para luchar contra la obesidad infantil y promover estilos de vida saludables",
+      "Dentro del programa USDA, para regular exportaciones agrícolas"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.40. ¿Qué entidad elaboró la Pirámide de la Alimentación Vegana y cuál es otra guía gráfica destacada de origen estadounidense?",
+    "opciones": [
+      "La SENC y el Triángulo Belga",
+      "La FEN y la Rueda de los Alimentos",
+      "La EFSA y la Pirámide Australiana",
+      "La Unión Vegetariana Española (UVE) y el Plato de Harvard (Plato para Comer Saludable)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.41. ¿Para qué sirven las Tablas de Composición de Alimentos (TCA)?",
+    "opciones": [
+      "Para conocer la composición en energía y nutrientes de los alimentos y así planificar y evaluar dietas, políticas nutricionales, investigaciones y nuevos productos",
+      "Únicamente para calcular el precio de la cesta de la compra",
+      "Exclusivamente para medir la fecha de caducidad de los alimentos",
+      "Solo para diagnosticar alergias alimentarias en laboratorio"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.42. ¿Cuál de los siguientes factores influye en la composición nutricional real de un alimento recogida en las TCA?",
+    "opciones": [
+      "El color del envase en el que se comercializa",
+      "La variedad, el tipo de cultivo o alimentación animal, la frescura/madurez, el almacenamiento y la preparación culinaria",
+      "El día de la semana en que se realiza la compra",
+      "La altura sobre el nivel del mar del supermercado"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.43. ¿Cuál de las siguientes es una base de datos española de composición de alimentos muy utilizada?",
+    "opciones": [
+      "USDA FoodData Central",
+      "McCance y Widdowson",
+      "BEDCA (Base de Datos Española de Composición de Alimentos)",
+      "Souci"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.44. ¿A qué países o ámbitos corresponden las tablas USDA FoodData Central, EuroFir y McCance y Widdowson?",
+    "opciones": [
+      "España, Francia y Bélgica respectivamente",
+      "Alemania, Italia y Dinamarca respectivamente",
+      "Australia, España y Alemania respectivamente",
+      "Estados Unidos, Europa (varios países europeos) e Inglaterra respectivamente"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.45. En las Tablas de Composición de Alimentos (TCA), ¿qué significan los símbolos «N», «Tr» y «0»?",
+    "opciones": [
+      "N = valores desconocidos sin información fiable; Tr = valores traza detectables pero no significativos; 0 = nutriente ausente o no detectable",
+      "N = nutriente normal; Tr = transgénico; 0 = 0% de agua",
+      "N = nitrógeno; Tr = triglicéridos; 0 = sin etiqueta",
+      "N = negativo; Tr = tratado térmicamente; 0 = porción no comestible"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.46. ¿A qué cantidad de alimento suelen corresponder los datos de nutrientes que aparecen en las TCA?",
+    "opciones": [
+      "A 100 g de peso bruto con cáscaras, huesos y espinas",
+      "A 100 g de porción comestible (peso neto sin desperdicio)",
+      "A 1 kg de alimento cocinado",
+      "A una ración estándar de 250 g sin pelar"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.47. Si una manzana tiene un peso bruto de 200 g, una porción comestible del 84% y aporta 50 kcal por cada 100 g de porción comestible, ¿cuál es su peso neto y su aporte energético?",
+    "opciones": [
+      "Peso neto: 200 g; Energía: 100 kcal",
+      "Peso neto: 84 g; Energía: 42 kcal",
+      "Peso neto: 168 g; Energía: 84 kcal",
+      "Peso neto: 168 g; Energía: 50 kcal"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.48. ¿Cuándo NO es necesario aplicar el factor de porción comestible al calcular nutrientes con una TCA?",
+    "opciones": [
+      "Cuando el alimento tiene huesos o cáscara gruesa",
+      "Cuando el alimento supera los 100 g",
+      "Cuando el cálculo se realiza para niños",
+      "Cuando el peso que tomamos corresponde ya al alimento sin desperdicio (peso neto)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.49. Según la Federación Española de Nutrición (FEN), ¿cómo se definen los hábitos alimentarios?",
+    "opciones": [
+      "Comportamientos conscientes, colectivos y repetitivos que conducen a las personas a seleccionar, consumir y utilizar determinados alimentos o dietas en respuesta a influencias sociales y culturales",
+      "Reacciones reflejas involuntarias del aparato digestivo tras ingerir nutrientes",
+      "Normas legales obligatorias sobre el horario de las comidas",
+      "Preferencias exclusivamente genéticas imposibles de aprender"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 2",
+    "pregunta": "2.50. Respecto a la consolidación de los hábitos alimentarios, ¿por qué son tan importantes las etapas iniciales de la vida?",
+    "opciones": [
+      "Porque en la infancia no influyen los factores sociales",
+      "Porque los hábitos se consolidan con el tiempo y en la etapa adulta y en personas mayores resulta muy difícil modificarlos",
+      "Porque los adultos no necesitan una alimentación equilibrada",
+      "Porque la alimentación deja de formar parte de la vida social en la edad adulta"
+    ],
+    "correcta": 1
   }
     
 
