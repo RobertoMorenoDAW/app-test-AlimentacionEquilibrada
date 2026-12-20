@@ -4623,6 +4623,611 @@ const BBDD_PREGUNTAS = [
       "Durante el ejercicio intenso las pérdidas por sudor nunca superan los 100 ml por hora"
     ],
     "correcta": 0
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.1. Los alimentos de origen animal:",
+    "opciones": [
+      "Son ricos en proteínas y aminoácidos esenciales, y su contenido en glúcidos también es alto.",
+      "El contenido de lípidos es variable; en la carne predominan los ácidos grasos insaturados y en el pescado los saturados.",
+      "Son ricos en vitaminas y minerales, como el hierro no hemo, zinc, fósforo y vitamina C.",
+      "Ninguna de las respuestas anteriores es correcta."
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.2. Desde el punto de vista de su estado físico, distinguimos estos tipos de leches:",
+    "opciones": [
+      "Leche evaporada, condensada y en polvo.",
+      "Leche evaporada, ionizada y en polvo.",
+      "Leche condensada, enriquecida y en polvo.",
+      "Leche condensada, semidesnatada y en polvo."
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.3. En cuanto a las recomendaciones de lácteos y sus derivados:",
+    "opciones": [
+      "La leche y sus derivados son alimentos de alto valor nutricional que pueden formar parte de una alimentación saludable y equilibrada, aunque no son imprescindibles.",
+      "El valor nutritivo de los derivados lácteos es variable, ya que, por ejemplo, las leches y los quesos contienen una proporción de grasa muy diversa dependiendo del tipo.",
+      "Algunos derivados lácteos como la mantequilla, flan, natillas y otros productos son ricos en grasa, azúcar y otros ingredientes, por lo que conviene limitar su consumo.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.4. Cuando existe una intolerancia a la lactosa:",
+    "opciones": [
+      "Se podrá consumir cierta cantidad de lácteos dependiendo del grado de tolerancia que tenga la persona.",
+      "Es necesario eliminar los lácteos de la dieta, independientemente del grado de tolerancia que tenga la persona.",
+      "Generalmente pueden consumir leche pero no yogur.",
+      "Se podrá consumir la leche siempre que se hierva previamente."
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.5. En cuanto a las carnes rojas y blancas:",
+    "opciones": [
+      "La carne roja contiene una alta concentración de mioglobina y la carne blanca contiene una menor cantidad de mioglobina, por eso presentan esos tonos de color.",
+      "Pertenecen al grupo de carnes blancas: pollo, pavo y conejo.",
+      "Pertenecen al grupo de carnes rojas: vaca, ternera, cerdo y cordero.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.6. Las carnes procesadas:",
+    "opciones": [
+      "Están clasificadas como “probablemente carcinogénica” para el ser humano (grupo 2A) debido a su probable asociación con algunos tipos de cáncer, como el de colon.",
+      "Están clasificadas como “carcinogénicas” (grupo 1) para el ser humano debido a su asociación con algunos tipos de cáncer, como el de colon.",
+      "Están clasificadas como “posiblemente carcinógeno” (grupo 2B) para el ser humano, debido a su posible asociación con algunos tipos de cáncer, como el de colon.",
+      "Están clasificadas como “posiblemente carcinógeno” (grupo 3) para el ser humano, debido a su posible asociación con algunos tipos de cáncer, como el de colon."
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.7. En cuanto a la composición nutricional del pescado:",
+    "opciones": [
+      "La cantidad de lípidos es variable, pero destacan por ser una fuente rica en ácidos grasos saturados, bajos en colesterol y calorías.",
+      "La cantidad de lípidos es variable, pero destacan por ser una fuente rica en ácidos grasos poliinsaturados omega 6, altos en colesterol y bajos en calorías.",
+      "La cantidad de lípidos es variable, pero destacan por ser una fuente rica en ácidos grasos poliinsaturados omega 3, bajos en colesterol y calorías.",
+      "La cantidad de lípidos es variable, pero destacan por ser una fuente rica en ácidos grasos poliinsaturados omega 3, altos en colesterol y bajos en calorías."
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.8. Dentro de los pescados azules encontramos:",
+    "opciones": [
+      "Atún, salmón, boquerón, sardina, pez espada.",
+      "Atún, salmón, lenguado, merluza, sardina.",
+      "Atún, salmón, bacalao, pescadilla, pez espada.",
+      "Atún, salmón, rape, boquerón, bacalao."
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.9. El huevo:",
+    "opciones": [
+      "Es un alimento de alto valor nutricional que puede formar parte de una dieta saludable y equilibrada pues es rico en proteínas, vitaminas y minerales.",
+      "Las proteínas del huevo se consideran proteínas de referencia, pues contiene todos los aminoácidos esenciales.",
+      "La mayor parte de las proteínas se encuentran en la clara y los lípidos en la yema.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.10. En cuanto a las recomendaciones de huevo:",
+    "opciones": [
+      "Se debe restringir la ingesta de huevos en todos los casos en la población debido a su alto contenido en colesterol que es perjudicial para la salud.",
+      "La evidencia actual es suficiente pues existen más estudios a favor que en contra de la relación entre el consumo de huevos y colesterol; se recomienda siempre la ingesta de huevos.",
+      "La evidencia actual no es suficiente pues existen estudios tanto a favor como en contra de la relación entre el consumo de huevos y colesterol; habrá que individualizar la recomendación.",
+      "Ninguna de las respuestas anteriores es correcta."
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.11. ¿Por qué es necesario alternar los alimentos de origen animal con los de origen vegetal en la dieta?",
+    "opciones": [
+      "Porque los alimentos de origen animal carecen de fibra",
+      "Porque los alimentos de origen animal no contienen aminoácidos esenciales",
+      "Porque los alimentos de origen animal carecen de proteínas y minerales",
+      "Porque los alimentos de origen animal no aportan vitaminas del complejo B"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.12. Según el Código Alimentario Español (CAE), ¿cómo se define la leche natural y cuál es la principal leche de consumo humano en España?",
+    "opciones": [
+      "Es el suero fermentado de oveja; la principal en España es la leche de cabra",
+      "Es el producto íntegro, no alterado ni adulterado y sin calostros del ordeño higiénico, regular, completo e ininterrumpido de hembras domésticas sanas; la principal en España es la de vaca",
+      "Es cualquier bebida vegetal enriquecida con calcio; la principal en España es la de soja",
+      "Es el producto obtenido tras eliminar completamente la grasa y los minerales del ordeño; la principal es la de oveja"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.13. ¿Cómo se elabora la denominada «leche sin lactosa» y por qué suele tener un sabor más dulce que la leche tradicional?",
+    "opciones": [
+      "Se le añade sacarosa refinada tras eliminar completamente sus proteínas",
+      "Se hierve a 150 °C hasta caramelizar la caseína",
+      "Se le añade la enzima lactasa, que separa la lactosa en glucosa y galactosa; al estar ya descompuestos, sabe más dulce pero mantiene el mismo contenido total en azúcares",
+      "Se sustituye toda la lactosa por edulcorantes artificiales sin calorías"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.14. ¿Qué metabolito se produce durante la fermentación de las leches fermentadas o acidificadas y qué efecto ejerce sobre el producto?",
+    "opciones": [
+      "Ácido úrico, que eleva el pH del producto",
+      "Colesterol libre, que aumenta su cremosidad",
+      "Etanol en alta graduación, que elimina las proteínas",
+      "Ácido láctico, que confiere acidez a la leche y ayuda a su conservación (además de reducir considerablemente su contenido en lactosa)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.15. ¿Qué caracteriza a la leche evaporada en cuanto a su elaboración, conservación tras abrirla y uso culinario habitual?",
+    "opciones": [
+      "Se concentra a baja temperatura y se esteriliza en latas; se conserva unas 48 horas en frío tras abrirse y se usa como alternativa a la nata líquida en cocina y repostería",
+      "Se deshidrata por completo en polvo y se conserva un año abierta a temperatura ambiente",
+      "Lleva un 50% de azúcar añadido y aporta 330 kcal por 100 g",
+      "No requiere ningún tratamiento térmico previo al envasado"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.16. ¿Qué composición nutricional destaca en la leche condensada tradicional?",
+    "opciones": [
+      "Carece de azúcares y aporta menos de 50 kcal por 100 g",
+      "Se le extrae el agua y se le añade un 50% de azúcar, tiene aprox. un 8% de grasa y aporta unas 330 kcal/100 g",
+      "Contiene un 80-90% de grasa y un 16% de agua",
+      "Está formada exclusivamente por suero lácteo fermentado sin calorías"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.17. ¿Qué científico descubrió la pasteurización y en qué consiste este tratamiento térmico aplicado a la leche?",
+    "opciones": [
+      "Henry Cavendish; consiste en congelar la leche a -20 °C",
+      "Lavoisier; consiste en hervir la leche a 150 °C durante 20 minutos",
+      "Louis Pasteur; consiste en elevar la temperatura sin superar los 100 °C durante un corto periodo de tiempo para eliminar gérmenes patógenos",
+      "Avicena; consiste en fermentar la leche con levaduras a temperatura ambiente"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.18. ¿Qué condiciones de temperatura y tiempo caracterizan a la leche esterilizada clásica frente a la leche UHT (uperización o ultrapasteurización)?",
+    "opciones": [
+      "Esterilizada: 65 °C durante 30 minutos; UHT: 72 °C durante 15 segundos",
+      "Esterilizada: 150 °C durante 2 segundos; UHT: 110 °C durante 20 minutos",
+      "Ambas aplican exactamente 100 °C durante 5 minutos",
+      "Esterilizada: 110-120 °C durante 15-20 minutos (destruye muchas vitaminas); UHT: 135-150 °C durante 2-4 segundos (destruye incluso esporas manteniendo prácticamente todo el valor nutricional)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.19. ¿Qué dos microorganismos específicos intervienen en la fermentación del yogur y cuál es la concentración mínima de bacterias vivas por gramo?",
+    "opciones": [
+      "Streptococcus thermophilus y Lactobacillus bulgaricus; concentración mínima de 10 millones de bacterias vivas por gramo",
+      "Bifidobacterium y Saccharomyces cerevisiae; concentración mínima de 100 bacterias por gramo",
+      "Escherichia coli y Lactobacillus casei; concentración mínima de 1 millón por litro",
+      "Únicamente levaduras silvestres sin bacterias lácticas"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.20. ¿Qué efectos nutricionales positivos ejerce la fermentación en el yogur?",
+    "opciones": [
+      "Aumenta el contenido de lactosa y dificulta la digestión de las proteínas",
+      "Mejora la digestibilidad de glúcidos y proteínas, aumenta niveles de algunas vitaminas, mejora la disponibilidad de minerales y reduce la lactosa",
+      "Elimina por completo el calcio y las bacterias probióticas",
+      "Convierte todas las grasas lácteas en ácidos grasos trans"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.21. Según el contenido en materia grasa, ¿cómo se clasifican los distintos tipos de nata?",
+    "opciones": [
+      "Doble nata (> 80%), nata (50-80%) y nata ligera (< 10%)",
+      "Doble nata (> 20%), nata (10-20%) y nata ligera (< 5%)",
+      "Doble nata (> 50%), nata (30-50%) y nata delgada o ligera (entre 12% y menos del 30%, no apta para montar)",
+      "Todas las natas contienen exactamente un 35% de materia grasa"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.22. ¿Cuál es la diferencia en la obtención de la «nata ácida» frente a la «nata dulce»?",
+    "opciones": [
+      "La nata ácida procede de leche de cabra y la dulce de leche de vaca",
+      "La nata ácida se obtiene añadiendo azúcar y la dulce añadiendo vinagre",
+      "No existe ninguna diferencia en su método de obtención",
+      "La nata ácida aparece al dejar la leche en reposo un tiempo, mientras que la nata dulce se obtiene sometiéndola a centrifugación"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.23. ¿Qué composición grasa y vitamínica caracteriza a la mantequilla?",
+    "opciones": [
+      "Contiene entre un 80% y un 90% de grasa, un 16% de agua y es rica en vitaminas A y D",
+      "Contiene un 15% de grasa, un 80% de agua y es rica en vitamina C",
+      "Contiene un 50% de proteínas de alto valor biológico y carece de grasas saturadas",
+      "Es un producto hipocalórico obtenido exclusivamente del suero de la cuajada"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.24. ¿A partir de qué subproducto lácteo se elabora el requesón y qué perfil nutricional presenta?",
+    "opciones": [
+      "A partir del batido de la nata higienizada; es altamente calórico",
+      "A partir del suero extraído de la cuajada (fermentado y calentado); posee proteínas, vitaminas y sales minerales, elevado valor nutritivo y bajo valor calórico",
+      "A partir de la leche condensada deshidratada; es muy rico en azúcares",
+      "A partir de nódulos de levaduras en agua; carece de proteínas"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.25. ¿Qué características definen al kéfir y qué precaución señala el Tema 9 sobre su elaboración casera?",
+    "opciones": [
+      "Es una mantequilla batida sin microorganismos; su elaboración casera es obligatoria",
+      "Es un queso extraduro de oveja; no contiene ningún microorganismo vivo",
+      "Es una leche fermentada por bacterias y levaduras (gránulos o nódulos), probiótico con pequeña parte de alcohol y gas carbónico; su elaboración casera no tiene ningún control sanitario",
+      "Solo existe el kéfir de agua y nunca se elabora con leche"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.26. En la composición nutricional general de las carnes, ¿qué porcentajes aproximados corresponden al agua, las proteínas y los lípidos?",
+    "opciones": [
+      "Agua: 20-30%; Proteínas: 60-80%; Lípidos: 0-2%",
+      "Agua: 90-95%; Proteínas: 5-10%; Lípidos: 50%",
+      "Agua: 40-50%; Proteínas: 5-8%; Lípidos: 40-60%",
+      "Agua: 60-80%; Proteínas: 20-30% (de alto valor biológico); Lípidos: variable entre el 3% y el 30%"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.27. Respecto a los glúcidos y al ácido fólico en la carne, ¿qué órgano supone la principal excepción a su contenido insignificante?",
+    "opciones": [
+      "El hígado",
+      "El músculo esquelético magro",
+      "El tejido adiposo subcutáneo",
+      "El tejido conjuntivo"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.28. ¿Qué carne supone una excepción destacada por su perfil lipídico más rico en grasas insaturadas (hasta un 50% monoinsaturadas y 15% poliinsaturadas)?",
+    "opciones": [
+      "La carne de cordero lechal",
+      "El cerdo ibérico",
+      "La carne de vacuno mayor",
+      "Los sesos y criadillas"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.29. ¿Qué tipo de carne constituye una fuente natural de ácidos grasos trans?",
+    "opciones": [
+      "La carne de pollo y pavo",
+      "La carne de conejo",
+      "La carne de los rumiantes",
+      "El pescado blanco o magro"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.30. Según las autoridades y organismos sanitarios, ¿cómo se clasifican el cerdo y el cordero a pesar de que tengan partes magras como el lomo?",
+    "opciones": [
+      "Como carnes blancas en todos sus cortes",
+      "Como pescados semigrasos",
+      "Como vísceras blancas",
+      "Como carnes rojas, pese a los intentos de la industria cárnica por incluirlas dentro de las carnes blancas"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.31. Según su contenido graso, relaciona correctamente los ejemplos de carne magra, intermedia y grasa del Tema 9:",
+    "opciones": [
+      "Magra: pollo, conejo o ternera; Intermedia: buey, partes del cerdo o cordero; Grasa: cerdo o pato",
+      "Magra: pato y cerdo; Intermedia: pollo y conejo; Grasa: ternera",
+      "Magra: buey y cordero; Intermedia: pato; Grasa: conejo y pavo",
+      "Todas las carnes de ave son siempre carnes grasas"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.32. ¿En qué dos grupos se subdividen las vísceras (partes no musculares) y qué caracteriza nutricionalmente a cada uno?",
+    "opciones": [
+      "Vísceras magras (sin colesterol) y vísceras insaturadas (ricas en omega-3)",
+      "Vísceras rojas (ej. hígado: proteicas, abundante colesterol y alto nivel de hierro) y vísceras blancas (ej. sesos o criadillas: elevado colesterol, grasa saturada y algo de fósforo)",
+      "Vísceras frescas y vísceras fermentadas exclusivamente",
+      "Vísceras animales y vísceras vegetales"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.33. Según la clasificación sobre carnes y cáncer recogida en el Tema 9, ¿en qué grupo se clasifica la carne roja y en qué porcentaje aumenta el riesgo de cáncer colorrectal cada porción diaria de 50 g de carne procesada?",
+    "opciones": [
+      "Carne roja en grupo 1; cada 50 g de procesada aumenta el riesgo en un 5%",
+      "Carne roja en grupo 3; cada 50 g de procesada aumenta el riesgo en un 50%",
+      "Carne roja como «probablemente carcinogénica» (grupo 2A); cada porción diaria de 50 g de carne procesada aumenta el riesgo de cáncer colorrectal en un 18%",
+      "Ninguna carne ha mostrado asociación con el cáncer colorrectal"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.34. Según el Código Alimentario Español (CAE), ¿cómo se define el término «pescado»?",
+    "opciones": [
+      "Únicamente los animales invertebrados de agua salada",
+      "Solo los peces grasos ricos en omega-3 criados en acuicultura",
+      "Cualquier crustáceo o molusco bivalvo",
+      "Todo animal vertebrado comestible, marino o de agua dulce, fresco o conservado por procedimientos autorizados"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.35. ¿Qué característica estructural del pescado le confiere una mayor digestibilidad en comparación con la carne?",
+    "opciones": [
+      "Su escaso tejido conjuntivo",
+      "Su alto contenido en fibra insoluble",
+      "Su elevada proporción de ácidos grasos saturados",
+      "La ausencia total de proteínas musculares"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.36. En la composición nutricional del pescado, ¿qué porcentaje de agua presenta y qué vitaminas liposolubles aporta especialmente el pescado azul?",
+    "opciones": [
+      "40-50% de agua; aporta exclusivamente vitamina K",
+      "75-80% de agua en magros (75% en azules); el pescado azul aporta vitaminas A y D (además de vitaminas del grupo B)",
+      "95% de agua; carece de vitaminas liposolubles",
+      "20-30% de agua; aporta vitamina C en grandes cantidades"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.37. ¿Qué porcentaje de contenido graso caracteriza al pescado azul, al pescado semigraso y al pescado blanco (magro)?",
+    "opciones": [
+      "Azul: 1-3%; Semigraso: 3-6%; Blanco: 6-16%",
+      "Azul: > 30%; Semigraso: 15-30%; Blanco: 5-15%",
+      "Azul o graso: 6-16%; Semigraso: 3-6%; Blanco o magro: 1-3%",
+      "Azul: 20-25%; Semigraso: 10-15%; Blanco: 0%"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.38. ¿Cuál de los siguientes grupos corresponde exclusivamente a pescados SEMIGRASOS según la tabla del Tema 9?",
+    "opciones": [
+      "Merluza, rape, lenguado, bacalao y pescadilla",
+      "Caballa, salmón, sardina, boquerón y atún",
+      "Abadejo, cazón, pez espada y tiburón",
+      "Trucha, besugo, salmonete, lubina y dorada"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.39. ¿Cuál es la recomendación semanal de consumo de pescado en población general y qué precaución debe tomarse con los pescados grandes como atún rojo, pez espada, tiburón o lucio?",
+    "opciones": [
+      "Consumir 3-4 raciones semanales; moderar los pescados grandes a una ración semanal por su mayor acumulación de mercurio en el tejido graso y priorizar especies pequeñas (boquerones, sardinas)",
+      "Consumir 1 ración al mes; priorizar siempre el pez espada y el tiburón",
+      "Consumir 7 raciones semanales de atún rojo para evitar el mercurio",
+      "Evitar totalmente el consumo de sardinas y boquerones"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.40. ¿Qué recomendación semanal se establece para el marisco en población sana y por qué debe limitarse en patologías como hipercolesterolemia o gota?",
+    "opciones": [
+      "5-6 raciones semanales; por su elevado contenido en azúcares simples",
+      "1-2 raciones semanales; porque algunos contienen cantidades importantes de colesterol (sobre todo en la cabeza de los crustáceos, que se recomienda evitar) y purinas (que elevan el ácido úrico)",
+      "Consumo diario ilimitado; no contiene colesterol ni purinas",
+      "Está prohibido para toda la población por su falta de proteínas"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.41. En la evaluación de la frescura del pescado (Caso práctico 2), ¿qué aspecto deben presentar los ojos, las agallas y las escamas de un pescado fresco?",
+    "opciones": [
+      "Ojos hundidos, agallas grises con mucosidad y escamas que se desprenden solas",
+      "Ojos opacos, agallas amarillentas y olor intenso a amoníaco",
+      "Ojos esféricos y salientes, agallas de color rojo vivo sin mucosidades y escamas abundantes y difíciles de retirar",
+      "Carne blanda que se hunde al tacto y cavidad abdominal opaca"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.42. Según la Tabla 8 del Caso práctico 1 («Recomendaciones en un caso de anemia»), ¿qué alimentos de origen animal destacan por aportar más hierro, más vitamina B9 y más vitamina B12 por 100 g respectivamente?",
+    "opciones": [
+      "Leche (hierro), carne de vacuno (B9) y leche (B12)",
+      "Pescado/atún (hierro), leche (B9) y carne de vacuno (B12)",
+      "Huevo (hierro), atún (B9) y leche (B12)",
+      "Carne de vacuno (2,5 mg de hierro), huevo (50 μg de vitamina B9) y pescado/atún (4 μg de vitamina B12)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.43. Según la Federación Española de Nutrición (FEN), ¿cómo se define el huevo?",
+    "opciones": [
+      "El cuerpo germinativo producido por las aves en su proceso de reproducción",
+      "Una emulsión artificial de lípidos y proteínas",
+      "Un derivado avícola compuesto exclusivamente por albúmina",
+      "Un alimento exclusivo de la gallina cuya calidad depende del color de la cáscara"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.44. ¿Qué fosfolípido contiene la yema del huevo y por qué es tan importante el nutriente que aporta?",
+    "opciones": [
+      "Esfingomielina; aporta vitamina C esencial para los huesos",
+      "Fosfatidilcolina (lecitina); es fuente importante de colina, esencial para el cerebro, sistema nervioso, función hepática y desarrollo del bebé en embarazo y lactancia",
+      "Caseína; aporta fibra soluble para el colon",
+      "Mioglobina; aporta hierro no hemo"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.45. ¿Cuál es el porcentaje aproximado de agua en la clara y en la yema del huevo?",
+    "opciones": [
+      "Clara: 50% de agua; Yema: 88% de agua",
+      "Ambas contienen exactamente un 70% de agua",
+      "Clara: alrededor del 88% de agua; Yema: alrededor del 50% de agua",
+      "Clara: 20% de agua; Yema: 10% de agua"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.46. ¿Cuál es la proteína más abundante del huevo y qué ocurre con la digestión de las proteínas de la clara si se consume cruda frente a cocinada?",
+    "opciones": [
+      "La caseína; cruda se digiere al 100% y cocinada se vuelve indigerible",
+      "El colágeno; no se digiere ni cruda ni cocinada",
+      "La gliadina; tanto la clara como la yema son indigeribles crudas",
+      "La ovoalbúmina; las proteínas de la clara solo se digieren parcialmente si se consume cruda y totalmente al cocinarla (mientras que las de la yema sí se aprovechan sin cocinar)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.47. ¿Cuántos gramos aproximados de proteínas, lípidos e hidratos de carbono aporta un huevo mediano y cuántas kilocalorías proporciona?",
+    "opciones": [
+      "Unos 6,4 g de proteínas, 4,8 g de lípidos, 0,34 g de hidratos de carbono y unas 84 kcal por unidad",
+      "Unos 20 g de proteínas, 15 g de lípidos, 10 g de hidratos de carbono y 250 kcal por unidad",
+      "Unos 2 g de proteínas, 12 g de lípidos, 5 g de hidratos de carbono y 180 kcal por unidad",
+      "Unos 12 g de proteínas, 0 g de lípidos, 0 g de hidratos de carbono y 48 kcal por unidad"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.48. ¿Qué proporción de ácidos grasos insaturados frente a saturados contienen los lípidos de la yema del huevo?",
+    "opciones": [
+      "65% saturados y 35% insaturados",
+      "65% insaturados (predominando los monoinsaturados) frente a 35% saturados",
+      "90% saturados y 10% insaturados",
+      "100% ácidos grasos trans"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.49. ¿Dónde se concentran las vitaminas liposolubles (A, D, E, K), la colina, la B9 y la B12 en el huevo, y qué vitaminas destacan principalmente en la clara?",
+    "opciones": [
+      "Liposolubles, B9 y B12 en la clara; vitamina C en la yema",
+      "Todas las vitaminas del huevo se encuentran exclusivamente en la cáscara",
+      "Liposolubles (A, D, E, K), colina, B9 y B12 en la yema; en la clara destacan sobre todo la vitamina B2 y la niacina",
+      "La clara contiene vitamina D y K; la yema solo contiene agua y niacina"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.50. ¿Qué pigmentos carotenoides con efecto antioxidante dan color a la yema del huevo?",
+    "opciones": [
+      "Clorofila y hemoglobina",
+      "Mioglobina y bilirrubina",
+      "Antocianinas y taninos",
+      "Luteína, zeaxantina y xantofilas"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.51. ¿Qué consumo diario de huevo recomiendan muchos expertos en población sana con dieta equilibrada y en qué patologías se aconseja precaución y limitarlo?",
+    "opciones": [
+      "Hasta un huevo al día en población sana; precaución y limitación en diabetes, dislipemias o enfermedad cardiovascular",
+      "Máximo un huevo al mes en población sana; consumo ilimitado en dislipemias",
+      "Al menos cuatro huevos diarios en pacientes con enfermedad cardiovascular",
+      "Está desaconsejado en población sana por elevar drásticamente el colesterol plasmático"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.52. ¿A qué temperatura debe elaborarse el huevo cocido o pasado por agua a fuego lento para que no se rompa la cáscara y el interior quede en su punto?",
+    "opciones": [
+      "A 40-50 °C",
+      "A 80-85 °C",
+      "A 135-150 °C",
+      "A 180-200 °C"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.53. En el método doméstico de sumergir un huevo crudo en un vaso con agua para comprobar su frescura, ¿qué indica su flotabilidad?",
+    "opciones": [
+      "Si flota en la superficie es completamente fresco y si se hunde no se puede consumir",
+      "La flotabilidad en agua no guarda ninguna relación con la frescura del huevo",
+      "Cuanto más se sumerja en el fondo (en horizontal), más fresco es; si se queda inclinado no es fresco pero aún se puede consumir; si flota, no se puede consumir",
+      "Todos los huevos de gallina flotan siempre porque la cáscara es porosa"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.54. ¿Por qué las proteínas del huevo reciben el nombre de «proteína patrón» o «proteínas de referencia» por organizaciones como la FAO?",
+    "opciones": [
+      "Porque son las únicas proteínas de origen animal sin aminoácidos azufrados",
+      "Porque aportan 9 kcal por gramo",
+      "Porque carecen de aminoácidos esenciales y sirven de valor mínimo",
+      "Porque contienen todos los aminoácidos esenciales en proporción óptima y se utilizan para medir la calidad de las proteínas de otros alimentos"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 9",
+    "pregunta": "9.55. ¿Cuál es la diferencia práctica respecto al calcio en el consumo de pescado según la forma de ingerirlo?",
+    "opciones": [
+      "El pescado aporta calcio especialmente si se consume con espinas (como pescados pequeños en conserva o boquerones)",
+      "El pescado solo aporta calcio si se fríe en mantequilla",
+      "El pescado azul carece totalmente de minerales",
+      "El calcio del pescado impide la absorción de los ácidos grasos omega-3"
+    ],
+    "correcta": 0
   }
     
 
