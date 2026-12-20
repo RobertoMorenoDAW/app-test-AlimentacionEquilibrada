@@ -4018,6 +4018,611 @@ const BBDD_PREGUNTAS = [
       "No cumple ninguna función en metaloenzimas y no presenta toxicidad en exceso"
     ],
     "correcta": 0
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.1. ¿Quién descubrió la composición del agua en 1782?",
+    "opciones": [
+      "Los químicos Margraff y Boyle.",
+      "Henry Cavendish.",
+      "Tales de Mileto.",
+      "Lavoisier."
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.2. En relación a los factores de los que depende la cantidad de agua corporal total…",
+    "opciones": [
+      "La mujer contiene proporcionalmente un mayor porcentaje de agua que el hombre.",
+      "A mayor edad menor cantidad de agua.",
+      "A mayor cantidad de grasa en un tejido, mayor será su proporción de agua.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.3. El agua intracelular corresponde, aproximadamente, al…",
+    "opciones": [
+      "20% del agua del organismo.",
+      "40% del agua del organismo.",
+      "60% del agua del organismo.",
+      "80% del agua del organismo."
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.4. En el líquido extracelular, el electrolito de mayor concentración es…",
+    "opciones": [
+      "El sodio.",
+      "El potasio.",
+      "El cloro.",
+      "El magnesio."
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.5. Hablamos de balance hídrico negativo cuando…",
+    "opciones": [
+      "Se pierden más líquidos de los que se ingieren.",
+      "No hay ni exceso ni defecto en la ingesta y pérdida de líquidos.",
+      "El agua que entra en el cuerpo es mayor que la que se pierde.",
+      "Es la situación óptima."
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.6. En relación al agua endógena…",
+    "opciones": [
+      "Se encuentra en cantidades variables en todos los alimentos, pero destaca especialmente en frutas, verduras, lácteos, carnes y pescados.",
+      "Es el agua que forma parte de otras bebidas de la dieta.",
+      "Proviene de las reacciones metabólicas.",
+      "Ninguna de las respuestas anteriores es correcta."
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.7. A través del riñón se pierden en torno a…",
+    "opciones": [
+      "100-200 ml de agua al día.",
+      "500 ml de agua al día.",
+      "1000-1500 ml de agua al día.",
+      "2000-2500 ml de agua al día."
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.8. En relación a los requerimientos de agua y recomendaciones…",
+    "opciones": [
+      "En la lactancia se requiere aumentar la ingesta de agua para la producción de leche.",
+      "En estados febriles es necesario ingerir una mayor cantidad de líquidos cuando aumenta la pérdida de agua y electrolitos corporales.",
+      "En personas mayores los requerimientos hídricos serán algo superiores y se promocionará una ingesta de agua suficiente y adecuada.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.9. Por cada gramo de glucógeno metabolizado se pierden…",
+    "opciones": [
+      "2 gramos de agua.",
+      "5 gramos de agua.",
+      "10 gramos de agua.",
+      "15 gramos de agua."
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.10. En relación a la intoxicación hídrica…",
+    "opciones": [
+      "Ocurre habitualmente, tanto en personas sanas como con patologías.",
+      "Suele aumentar la concentración de sodio en la sangre.",
+      "Ocurre tras un consumo de grandes cantidades de líquidos que superen los valores de excreción renal o debido a que la eliminación es deficitaria.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.11. ¿Qué filósofo afirmaba en el año 640 a. C. que el agua era el elemento básico del universo del que procedían todas las cosas?",
+    "opciones": [
+      "Tales de Mileto",
+      "Aristóteles",
+      "Henry Cavendish",
+      "Lavoisier"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.12. ¿Qué observaron los químicos Margraff y Boyle en los siglos XVII y XVIII al destilar agua, y qué lograron posteriormente Lavoisier y Laplace?",
+    "opciones": [
+      "Margraff y Boyle sintetizaron agua pura y Lavoisier propuso la teoría de los cuatro elementos",
+      "Margraff y Boyle observaron que se producía gas, líquido y sólido; Lavoisier y Laplace obtuvieron agua artificial pura",
+      "Margraff y Boyle descubrieron la hormona ADH y Lavoisier los osmorreceptores",
+      "Ambos grupos concluyeron que el agua era un único elemento químico indivisible"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.13. ¿Qué tipo de enlace une al átomo de oxígeno con los dos átomos de hidrógeno en una molécula de agua?",
+    "opciones": [
+      "Enlace peptídico",
+      "Enlace glucosídico",
+      "Enlaces covalentes",
+      "Enlace iónico metálico"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.14. ¿Qué función fundamental desempeña el agua intracelular dentro de las células?",
+    "opciones": [
+      "Se limita a lubricar las articulaciones sinoviales",
+      "Actúa únicamente como barrera externa contra microorganismos",
+      "Impide el intercambio de sustancias a través de la membrana",
+      "Actúa como disolvente para las sustancias que se mueven en el citoplasma, es el medio donde ocurren los procesos celulares y participa en el equilibrio osmótico"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.15. ¿En qué dos subcompartimentos principales suele clasificarse el agua extracelular (además de incluir en muchas clasificaciones al agua transcelular)?",
+    "opciones": [
+      "Plasmática e intersticial",
+      "Intracelular y citoplasmática",
+      "Hepática y adiposa",
+      "Gástrica y pancreática"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.16. ¿A qué corresponde el agua transcelular (o intercelular) y qué volumen aproximado supone en el organismo?",
+    "opciones": [
+      "Al agua del interior de los glóbulos rojos; supone unos 25 litros",
+      "A fluidos como el pericárdico, intraocular, cerebroespinal, sinovial o peritoneal; puede suponer de 1 a 2 litros",
+      "Al agua exclusiva del tejido adiposo; supone unos 11 litros",
+      "Al volumen total de orina excretado en una semana"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.17. ¿Qué es el líquido intersticial o tisular y qué volumen aproximado tiene una persona adulta?",
+    "opciones": [
+      "Es el líquido del interior del núcleo celular; alrededor de 2 litros",
+      "Es el agua que se elimina únicamente por la respiración; unos 400 ml",
+      "Es el líquido que rodea las células (intersticio) y actúa como intermediario entre el plasma sanguíneo y el líquido intracelular; alrededor de 11 litros",
+      "Es sinónimo exclusivo de sangre venosa; unos 5 litros"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.18. ¿Qué órganos o tejidos presentan un porcentaje elevado de agua frente al tejido adiposo, y qué porcentaje aproximado de agua contiene este último?",
+    "opciones": [
+      "El tejido adiposo tiene un 80% de agua y el cerebro solo un 10%",
+      "Todos los órganos y tejidos del cuerpo tienen exactamente un 60% de agua",
+      "Los huesos tienen más agua que la sangre y la linfa",
+      "Sangre, linfa, riñones, corazón, cerebro, hígado y músculos tienen un porcentaje elevado; el tejido adiposo contiene en torno al 10% de agua"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.19. ¿Qué son los electrolitos y en qué unidad se mide la composición electrolítica de los compartimentos corporales?",
+    "opciones": [
+      "Sustancias que al disolverse en agua se disocian en iones con carga positiva (cationes) o negativa (aniones); se miden en miliequivalentes (mEq o mEq/L)",
+      "Lípidos insolubles en agua; se miden en kilocalorías",
+      "Proteínas fibrosas del plasma; se miden en gramos por metro cuadrado",
+      "Carbohidratos complejos; se miden en Unidades Internacionales (UI)"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.20. ¿Cuáles son los dos electrolitos de mayor concentración en el líquido INTRACELULAR según el Tema 8?",
+    "opciones": [
+      "Sodio (Na+) y cloro (Cl-)",
+      "Potasio (K+) y magnesio (Mg2+)",
+      "Calcio (Ca2+) y bicarbonato (HCO3-)",
+      "Sodio (Na+) y calcio (Ca2+)"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.21. Según la Tabla 3 de composición electrolítica de los compartimentos, ¿cuáles son los valores normales en plasma de sodio (Na+) y potasio (K+)?",
+    "opciones": [
+      "Na+: 12 mEq/L y K+: 150 mEq/L",
+      "Na+: 96-106 mEq/L y K+: 24-27 mEq/L",
+      "Na+: 135-145 mEq/L y K+: 3,5-5,0 mEq/L",
+      "Na+: 1,5-2,5 mEq/L y K+: 75 mEq/L"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.22. ¿Cómo mantiene el organismo la distribución constante de agua y electrolitos entre compartimentos para lograr el equilibrio osmótico?",
+    "opciones": [
+      "Exclusivamente por la ingesta de bebidas isotónicas cada hora",
+      "Impidiendo por completo el paso de agua a través de las membranas",
+      "Solo mediante el almacenamiento de grasa subcutánea",
+      "Mediante la permeabilidad selectiva de la membrana y sistemas de transporte con consumo de energía como la bomba sodio-potasio (Na+-K+), que saca sodio e introduce potasio"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.23. ¿Qué consecuencias pueden provocar las variaciones importantes en los niveles de electrolitos de los compartimentos corporales?",
+    "opciones": [
+      "Efectos adversos sobre el estado de hidratación y el pH sanguíneo, pudiendo llegar a causar la muerte si no se reponen a tiempo",
+      "Únicamente una ligera disminución del apetito sin riesgo clínico",
+      "Aumento inmediato de la síntesis de proteínas musculares",
+      "No tienen impacto sobre el pH ni sobre el equilibrio hídrico"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.24. ¿Qué tres tipos de balance hídrico se distinguen según la relación entre ingesta y pérdida de líquidos?",
+    "opciones": [
+      "Balance ácido, balance básico y balance neutro",
+      "Balance positivo (sobrehidratación), balance negativo (deshidratación) y balance en equilibrio (situación óptima)",
+      "Balance intracelular, balance intersticial y balance plasmático",
+      "Balance calórico, balance proteico y balance lipídico"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.25. ¿Qué estructuras nerviosas detectan un aumento de la osmolaridad plasmática para activar el mecanismo de la sed?",
+    "opciones": [
+      "Los alvéolos pulmonares",
+      "Las papilas gustativas del estómago",
+      "Los osmorreceptores del centro hipotalámico",
+      "Las células beta del páncreas"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.26. ¿En qué grupos de población puede verse alterado o variar el mecanismo fisiológico de la sed?",
+    "opciones": [
+      "Únicamente en adultos jóvenes sedentarios",
+      "Solo en personas que siguen dietas ricas en frutas",
+      "Exclusivamente en hombres adultos sanos",
+      "En ancianos, bebés, deportistas y personas enfermas"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.27. ¿Qué hormona regula la excreción renal de agua impidiendo que se pierda más agua por la orina mediante su reabsorción cuando la hidratación es insuficiente?",
+    "opciones": [
+      "Hormona antidiurética (ADH) o vasopresina",
+      "Insulina",
+      "Tiroxina",
+      "Melatonina"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.28. ¿Qué ocurre con la hormona antidiurética (ADH) cuando el agua corporal es excesiva?",
+    "opciones": [
+      "Aumenta al máximo la reabsorción renal para retener todo el líquido",
+      "No produce un aumento de la reabsorción renal, dando lugar a una mayor excreción de agua a través de la orina",
+      "Detiene por completo la filtración glomerular",
+      "Se transforma en aldosterona en el hígado"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.29. ¿Cuál es el aporte medio diario de agua procedente de los alimentos y qué relación mínima debe mantener la ingesta hídrica con la ingesta energética?",
+    "opciones": [
+      "Unos 100 ml diarios de alimentos; mínimo 0,1 ml por cada kcal",
+      "Unos 3 litros diarios de alimentos; mínimo 5 ml por cada kcal",
+      "Alrededor de 1 litro diario de alimentos; la ingesta hídrica mínima debe ser de 1 ml por cada kcal alimentaria",
+      "Los alimentos sólidos no aportan agua aprovechable"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.30. ¿Qué porcentaje de agua contiene 100 g de sandía según el ejemplo ilustrativo del Tema 8?",
+    "opciones": [
+      "Un 55%",
+      "Un 70%",
+      "Un 82%",
+      "Un 95%"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.31. ¿Cuánta agua endógena produce la combustión metabólica de 1 g de glúcidos, 1 g de proteínas y 1 g de grasa respectivamente?",
+    "opciones": [
+      "Glúcidos: 0,55-0,6 g; Proteínas: 0,41 g; Grasas: 1,07 g (sumando aprox. 200-300 ml/día)",
+      "Glúcidos: 1,07 g; Proteínas: 0,6 g; Grasas: 0,41 g",
+      "Glúcidos: 2,0 g; Proteínas: 2,0 g; Grasas: 0,5 g",
+      "Glúcidos: 0,1 g; Proteínas: 1,5 g; Grasas: 0,2 g"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.32. ¿Por qué la oxidación metabólica de las proteínas produce una pérdida NETA de agua en el organismo?",
+    "opciones": [
+      "Porque las proteínas no generan agua al oxidarse",
+      "Debido a la excreción renal necesaria para eliminar los productos de desecho nitrogenados",
+      "Porque bloquean la absorción intestinal de líquidos",
+      "Porque inhiben completamente la sensación de sed"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.33. ¿Cuál es la vía principal de excreción de agua en condiciones normales y qué factores dietéticos aumentan las necesidades de agua para dicha excreción?",
+    "opciones": [
+      "La vía fecal; el consumo de agua mineral",
+      "La vía pulmonar; el consumo de frutas",
+      "La vía renal; la ingesta excesiva de sal o de proteínas y los procesos que generan proteólisis",
+      "La vía cutánea insensible; el consumo de aceite de oliva"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.34. ¿Qué volumen aproximado de agua se pierde al día por vía fecal en condiciones normales y hasta qué porcentaje puede llegar el contenido de agua en las heces en caso de diarrea?",
+    "opciones": [
+      "1.000-1.500 ml/día en condiciones normales; hasta un 50% en diarrea",
+      "300-400 ml/día en condiciones normales; hasta un 60% en diarrea",
+      "50 ml/día en condiciones normales; hasta un 70% en diarrea",
+      "100-200 ml/día en condiciones normales (60-80% de agua en heces); puede llegar al 95% en caso de diarrea"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.35. ¿Cómo influye la fibra soluble frente a la fibra insoluble en las pérdidas de agua por vía fecal?",
+    "opciones": [
+      "Con la fibra soluble se excreta menos agua (al ser fermentable el agua queda libre y se reabsorbe), mientras que la fibra insoluble es excretada arrastrando casi toda el agua",
+      "La fibra soluble arrastra más agua hacia las heces que la insoluble",
+      "Ningún tipo de fibra modifica el contenido de agua de las heces",
+      "Las personas vegetarianas pierden menos agua fecal debido a la fibra insoluble"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.36. ¿Qué volumen medio diario de agua se pierde por vía pulmonar (respiración) y en qué situaciones se acentúan estas pérdidas?",
+    "opciones": [
+      "100-200 ml/día; se acentúan al dormir en ambientes cálidos",
+      "300-400 ml/día; se acentúan al aumentar la frecuencia respiratoria (ambientes altos y fríos, ejercicio intenso, fiebre)",
+      "1.000-1.500 ml/día; disminuyen con el ejercicio intenso",
+      "2 litros/día; solo ocurren en personas con insuficiencia renal"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.37. ¿Qué diferencia existe entre las pérdidas cutáneas insensibles y las sensibles (sudor)?",
+    "opciones": [
+      "Las insensibles representan 2 litros por hora y las sensibles solo 100 ml/día",
+      "Las pérdidas sensibles ocurren solo en reposo y las insensibles solo en deportistas",
+      "Las insensibles suponen 300-400 ml/día y tienen poca trascendencia en sanos; las sensibles (sudor) pueden alcanzar de 0,4 a 2 litros por hora en deportistas, fiebre o hipertiroidismo",
+      "Las pérdidas cutáneas no contienen agua ni electrolitos"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.38. Según la OMS, el IOM y la EFSA, ¿cuáles son las recomendaciones generales de ingesta de agua para adultos sanos?",
+    "opciones": [
+      "OMS: 10-15 ml/kg/día; IOM/EFSA: 1 L mujeres y 1,5 L hombres",
+      "OMS: 60-70 ml/kg/día; IOM/EFSA: 5 L mujeres y 6 L hombres",
+      "OMS: exactamente 4 litros fijos sin importar peso ni sexo",
+      "OMS: 30-35 ml/kg de peso/día; IOM y EFSA: 2-2,7 L/día en mujeres adultas y 2,5-3,7 L/día en hombres adultos (incluyendo líquidos y alimentos)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.39. ¿Qué incremento diario de agua se recomienda a nivel general durante el embarazo y durante la lactancia respectivamente?",
+    "opciones": [
+      "Embarazo: aumentar unos 300 ml/día (2-2,5 L/día o más); Lactancia: aumentar 600-700 ml extra al día",
+      "Embarazo: reducir 300 ml/día; Lactancia: mantener igual que en adultos",
+      "Embarazo: aumentar 2 litros extra; Lactancia: aumentar 100 ml extra",
+      "En ambas etapas se recomienda restringir el agua a 1 litro diario"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.40. ¿Por qué los bebés y lactantes presentan mayores pérdidas de agua cutáneas?",
+    "opciones": [
+      "Porque tienen una menor proporción de agua corporal que los ancianos",
+      "Porque tienen una mayor proporción de agua corporal y un área de superficie corporal muy grande por unidad de peso",
+      "Porque sus glándulas sudoríparas eliminan 2 litros por hora",
+      "Porque no poseen líquido extracelular"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.41. ¿Por qué las personas mayores tienen un mayor riesgo de deshidratación?",
+    "opciones": [
+      "Porque su sensación de sed aumenta de forma descontrolada",
+      "Porque su capacidad renal para concentrar la orina es muy superior a la de los jóvenes",
+      "Porque disminuye la sensación de sed y la capacidad de mantener el balance hídrico, sumado a posibles enfermedades (renales, cognitivas, deglución) y medicamentos",
+      "Porque necesitan beber menos de 500 ml de agua al día"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.42. Además de la movilización del glucógeno hepático, ¿qué otro mecanismo provoca una mayor pérdida de agua corporal en las dietas muy bajas en hidratos de carbono?",
+    "opciones": [
+      "La retención extrema de sodio en el intestino",
+      "La disminución total de la filtración renal",
+      "La transformación de las grasas en fibra insoluble",
+      "El aumento de cuerpos cetónicos circulantes, que al filtrarse por el riñón incrementan la liberación de sodio y la diuresis"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.43. ¿Qué patologías y medicamentos citados en el Tema 8 pueden alterar el equilibrio hidroelectrolítico?",
+    "opciones": [
+      "Insuficiencia cardíaca, enfermedad renal, alteraciones de la ADH, fiebre alta, diarrea/vómitos; medicamentos como diuréticos, antihipertensivos, antiácidos, corticoides, antidiabéticos orales y laxantes",
+      "Únicamente las fracturas óseas y los suplementos de vitamina C",
+      "Solo la miopía y el uso de gafas graduadas",
+      "Ningún medicamento comercial influye en el equilibrio hídrico"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.44. ¿Qué trastorno electrolítico peligroso acompaña a la intoxicación hídrica y qué síntomas pueden aparecer en casos graves?",
+    "opciones": [
+      "Hipernatremia; causa únicamente sed intensa",
+      "Hiponatremia (disminución del sodio en sangre); en casos graves provoca confusión, vómitos, problemas de equilibrio, convulsiones y coma",
+      "Hipercalcemia; causa solo caries dental",
+      "Hipoglucemia leve sin afectación neurológica"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.45. ¿En qué situaciones suele ocurrir con mayor frecuencia la hiperhidratación y cuál es su tratamiento principal?",
+    "opciones": [
+      "Solo por comer frutas ricas en agua; se trata aumentando la ingesta de sal",
+      "Exclusivamente en adultos sanos en verano; se trata con ejercicio intenso",
+      "En enfermedades como cardiopatías, nefropatías, alteraciones de la ADH o en bebés con riñones inmaduros; se trata disminuyendo la ingesta hídrica y con medicamentos como diuréticos",
+      "Nunca requiere tratamiento médico"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.46. ¿Por qué normalmente NO se establece una ingesta máxima tolerable (UL) oficial de agua?",
+    "opciones": [
+      "Porque el agua no puede causar toxicidad en ninguna circunstancia",
+      "Porque no existe forma de medir el volumen de agua ingerida",
+      "Porque el agua no se absorbe en el intestino delgado",
+      "Debido a los mecanismos naturales eficaces del organismo (riñones, hígado, hipófisis y corazón) para eliminar el exceso y mantener el equilibrio"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.47. Cuando se produce una deshidratación, ¿en qué orden se pierde el agua de los compartimentos corporales?",
+    "opciones": [
+      "Primero se pierde agua extracelular y, posteriormente, la intracelular, seguida de una redistribución para mantener el volumen sanguíneo y proteger los órganos",
+      "Primero se pierde agua del interior del núcleo celular y nunca del plasma",
+      "Solo se pierde agua del tejido adiposo",
+      "Se pierde exclusivamente agua transcelular sin afectar al volumen sanguíneo"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.48. ¿Cuál de los siguientes conjuntos incluye signos y síntomas característicos de la deshidratación?",
+    "opciones": [
+      "Orina abundante y transparente, bradicardia y exceso de sudoración",
+      "Sed, sequedad de boca y mucosas, ojos hundidos, flacidez en la piel, orina concentrada y escasa, cansancio, confusión mental, taquicardia y estreñimiento",
+      "Aumento del peristaltismo intestinal y diarrea acuosa por exceso de agua",
+      "Aumento del rendimiento intelectual y de la memoria a corto plazo"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.49. ¿A partir de qué porcentaje de pérdida de peso corporal afecta la deshidratación al rendimiento deportivo e intelectual, y qué porcentaje de pérdida de agua corporal puede ocasionar la muerte?",
+    "opciones": [
+      "Afecta a partir del 10% del peso corporal y es mortal a partir del 50%",
+      "Afecta a partir del 0,1% del peso corporal y es mortal al 5%",
+      "Afecta al rendimiento físico e intelectual a partir del 2% del peso corporal; una pérdida del 20% del agua corporal puede ocasionar la muerte",
+      "La deshidratación no afecta nunca al rendimiento intelectual"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.50. ¿Cómo deben reponerse las aportaciones hídricas frente a una deshidratación?",
+    "opciones": [
+      "Bebiendo 3 litros de golpe en menos de cinco minutos",
+      "Suspendiendo totalmente la ingesta de alimentos y líquidos durante 24 horas",
+      "Ingiriendo únicamente bebidas alcohólicas fermentadas y café solo",
+      "De forma gradual, con la ingesta repetida de pequeñas tomas de comida de gran contenido hídrico, infusiones, agua y, si es necesario, soluciones de rehidratación"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.51. En el Caso práctico 3 sobre hidratación, ¿qué mensaje clave debe transmitirse respecto al agua frente a refrescos, batidos o zumos industriales?",
+    "opciones": [
+      "El agua siempre debe ser la bebida principal para equilibrar el balance hídrico (aportando además minerales disueltos), mientras que zumos industriales, refrescos o alcohol deben ser de consumo esporádico",
+      "Los refrescos azucarados y zumos industriales hidratan igual de bien que el agua y pueden sustituirla a diario",
+      "El agua no contiene minerales disueltos y debe evitarse en comidas",
+      "Las bebidas vegetales y batidos deben ser la única fuente diaria de hidratación"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.52. Según la Tabla 7 (Composición corporal media en un adulto sano de 65 kg), ¿qué porcentaje aproximado corresponde al agua, las proteínas y la grasa?",
+    "opciones": [
+      "Agua: 40%; Proteína: 30%; Grasa: 25%",
+      "Agua: 62,4%; Proteína: 16,4%; Grasa: 15,3% (más 4,8% minerales óseos y 1,1% otros minerales)",
+      "Agua: 80%; Proteína: 10%; Grasa: 5%",
+      "Agua: 50%; Proteína: 25%; Grasa: 20%"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.53. ¿En qué dos compartimentos fundamentales divide al cuerpo humano el «modelo bicompartimental» de composición corporal?",
+    "opciones": [
+      "Cabeza y tronco",
+      "Líquido plasmático y líquido cefalorraquídeo",
+      "Tejido magro (o masa libre de grasa) y masa grasa (o tejido adiposo)",
+      "Huesos largos y huesos cortos"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.54. Para calcular el total de agua que aporta una dieta completa (Resolución del caso práctico de la unidad), ¿qué tres componentes deben sumarse?",
+    "opciones": [
+      "Solo el agua embotellada y el peso bruto de la fruta",
+      "La orina excretada, el sudor y el peso corporal",
+      "Únicamente los gramos de sodio, potasio y cloro de la dieta",
+      "Los líquidos incorporados, el agua procedente de los alimentos (consultable en TCA) y el agua endógena procedente de los procesos metabólicos de los macronutrientes"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 8",
+    "pregunta": "8.55. ¿Cuál de las siguientes afirmaciones resume correctamente el impacto del ejercicio y la deshidratación voluntaria en culturistas u otros deportistas?",
+    "opciones": [
+      "La restricción voluntaria de líquidos junto con la sudoración excesiva puede provocar deshidratación grave, pérdida de rendimiento y riesgo de daño orgánico",
+      "La deshidratación voluntaria mejora la atención, la memoria a corto plazo y la rapidez psicomotriz",
+      "En deportistas nunca se producen casos de intoxicación hídrica ni hiponatremia",
+      "Durante el ejercicio intenso las pérdidas por sudor nunca superan los 100 ml por hora"
+    ],
+    "correcta": 0
   }
     
 
