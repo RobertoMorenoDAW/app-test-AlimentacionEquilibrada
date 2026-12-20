@@ -1104,6 +1104,556 @@ const BBDD_PREGUNTAS = [
       "Porque la alimentación deja de formar parte de la vida social en la edad adulta"
     ],
     "correcta": 1
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.1. ¿Qué establece la Primera Ley de la Termodinámica aplicada a los sistemas biológicos?",
+    "opciones": [
+      "La energía no se crea ni se destruye, solo se transforma de una forma a otra",
+      "La entropía del universo tiende siempre a disminuir",
+      "Toda la energía química de los alimentos se convierte al 100% en trabajo mecánico",
+      "Los seres vivos pueden generar energía a partir de la nada en situaciones de ayuno"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.2. ¿Qué afirma la Segunda Ley de la Termodinámica?",
+    "opciones": [
+      "La energía total de un sistema aislado aumenta continuamente",
+      "En todo proceso espontáneo, la entropía (desorden) del universo tiende a aumentar y parte de la energía se disipa en forma de calor",
+      "Las reacciones exergónicas nunca liberan calor",
+      "El calor fluye espontáneamente de un cuerpo frío a uno caliente"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.3. Desde el punto de vista termodinámico, ¿qué tipo de sistema son los seres vivos?",
+    "opciones": [
+      "Sistemas aislados que no intercambian materia ni energía",
+      "Sistemas cerrados que solo intercambian calor",
+      "Sistemas abiertos que intercambian materia y energía con su entorno",
+      "Sistemas en equilibrio termodinámico estático"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.4. ¿Qué representa la energía libre de Gibbs (ΔG) en una reacción bioquímica?",
+    "opciones": [
+      "El volumen total de oxígeno consumido en reposo",
+      "La temperatura corporal media en ayunas",
+      "La cantidad total de agua intracelular",
+      "La cantidad de energía disponible para realizar trabajo útil a temperatura y presión constantes"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.5. ¿Cómo se clasifica una reacción química cuando la variación de energía libre de Gibbs es negativa (ΔG < 0)?",
+    "opciones": [
+      "Exergónica y espontánea (libera energía)",
+      "Endergónica y no espontánea (requiere aporte de energía)",
+      "En equilibrio químico sin intercambio energético",
+      "Exclusivamente anabólica y reductora"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.6. ¿Qué caracteriza a una reacción endergónica (ΔG > 0) en el metabolismo celular?",
+    "opciones": [
+      "Ocurre de forma espontánea liberando ATP",
+      "Requiere un aporte externo de energía para producirse, habitualmente acoplándose a la hidrólisis del ATP",
+      "Siempre corresponde a la degradación de glucosa",
+      "Disminuye la cantidad de energía almacenada en los productos"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.7. ¿Qué magnitud termodinámica mide el contenido calórico o calor intercambiado en una reacción a presión constante?",
+    "opciones": [
+      "Entropía (S)",
+      "Cociente respiratorio (CR)",
+      "Entalpía (H)",
+      "Tasa metabólica basal (TMB)"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.8. ¿Cuál es la ecuación fundamental que relaciona la energía libre de Gibbs (ΔG), la entalpía (ΔH), la temperatura absoluta (T) y la entropía (ΔS)?",
+    "opciones": [
+      "ΔG = ΔH + T · ΔS",
+      "ΔG = T · ΔS / ΔH",
+      "ΔG = ΔH · ΔS - T",
+      "ΔG = ΔH - T · ΔS"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.9. ¿Cuál es la función principal del ATP (adenosín trifosfato) en las células?",
+    "opciones": [
+      "Actuar como moneda energética universal acoplando reacciones exergónicas con reacciones endergónicas",
+      "Almacenar energía a largo plazo durante meses en el tejido adiposo",
+      "Transportar oxígeno desde los pulmones a los tejidos",
+      "Regular la acidez del jugo gástrico"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.10. ¿Qué componentes forman la estructura química de una molécula de ATP?",
+    "opciones": [
+      "Una glucosa, una fructosa y dos grupos fosfato",
+      "Una base nitrogenada (adenina), un azúcar pentosa (ribosa) y tres grupos fosfato",
+      "Un ácido graso, un glicerol y tres aminoácidos",
+      "Una timina, una desoxirribosa y un grupo fosfato"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.11. ¿Qué ocurre cuando se hidroliza el enlace fosfoanhídrido terminal del ATP?",
+    "opciones": [
+      "Se absorbe gran cantidad de energía y se forma glucosa",
+      "Se sintetiza directamente un triglicérido",
+      "Se libera energía útil y se produce ADP (adenosín difosfato) más fosfato inorgánico (Pi)",
+      "Se destruye la ribosa y la adenina"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.12. Según su fuente de carbono y energía, ¿cómo se clasifican los seres humanos?",
+    "opciones": [
+      "Fotoautótrofos",
+      "Quimioautótrofos",
+      "Fotoheterótrofos",
+      "Quimioheterótrofos (obtienen energía y carbono de compuestos orgánicos sintetizados por otros seres vivos)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.13. ¿Qué diferencia a los organismos autótrofos de los heterótrofos?",
+    "opciones": [
+      "Los autótrofos sintetizan materia orgánica a partir de compuestos inorgánicos (como CO2), mientras que los heterótrofos dependen de materia orgánica preformada",
+      "Los autótrofos no utilizan ATP en sus células",
+      "Los heterótrofos realizan la fotosíntesis en presencia de luz solar",
+      "Los autótrofos solo pueden vivir en ausencia de agua"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.14. ¿Qué caracteriza a las rutas metabólicas catabólicas?",
+    "opciones": [
+      "Son rutas de síntesis que consumen ATP",
+      "Son rutas degradativas y oxidativas que descomponen moléculas complejas en otras más simples liberando energía",
+      "Solo ocurren durante el crecimiento fetal",
+      "Transforman agua y CO2 en almidón"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.15. ¿Qué caracteriza a las rutas metabólicas anabólicas?",
+    "opciones": [
+      "Degradan proteínas para obtener energía inmediata",
+      "Siempre tienen un ΔG negativo y no requieren ATP",
+      "Son rutas biosintéticas y reductoras que construyen moléculas complejas a partir de precursores sencillos consumiendo energía (ATP)",
+      "Únicamente se producen en el intestino grueso"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.16. ¿Cuál es la unidad oficial de energía en el Sistema Internacional (SI)?",
+    "opciones": [
+      "La caloría (cal)",
+      "El vatio (W)",
+      "El gramo (g)",
+      "El julio (J), expresado habitualmente en nutrición como kilojulio (kJ)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.17. ¿Cómo se define una kilocaloría (kcal)?",
+    "opciones": [
+      "La cantidad de calor necesaria para elevar en 1 °C la temperatura de 1 kg (1 litro) de agua (de 14,5 °C a 15,5 °C)",
+      "La cantidad de calor necesaria para hervir 10 litros de agua",
+      "La energía que aporta 1 gramo de agua pura",
+      "El trabajo realizado al levantar 1 kg a 1 metro de altura"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.18. ¿Cuál es la equivalencia exacta entre kilocalorías (kcal) y kilojulios (kJ)?",
+    "opciones": [
+      "1 kcal = 1 kJ",
+      "1 kcal = 4,184 kJ (aproximadamente 4,2 kJ)",
+      "1 kcal = 9,0 kJ",
+      "1 kJ = 4,184 kcal"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.19. Si un alimento aporta 200 kcal, ¿a cuántos kilojulios (kJ) equivale aproximadamente?",
+    "opciones": [
+      "48 kJ",
+      "418 kJ",
+      "837 kJ",
+      "1.800 kJ"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.20. Según los factores de Atwater utilizados en nutrición humana, ¿cuál es el valor energético neto de los hidratos de carbono, proteínas y lípidos?",
+    "opciones": [
+      "Hidratos de carbono: 9 kcal/g; Proteínas: 4 kcal/g; Lípidos: 4 kcal/g",
+      "Hidratos de carbono: 7 kcal/g; Proteínas: 4 kcal/g; Lípidos: 9 kcal/g",
+      "Hidratos de carbono: 4 kcal/g; Proteínas: 7 kcal/g; Lípidos: 9 kcal/g",
+      "Hidratos de carbono: 4 kcal/g; Proteínas: 4 kcal/g; Lípidos: 9 kcal/g"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.21. ¿Cuántas kilocalorías por gramo aporta el alcohol (etanol), aunque no se considere un nutriente?",
+    "opciones": [
+      "7 kcal/g",
+      "4 kcal/g",
+      "9 kcal/g",
+      "2 kcal/g"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.22. ¿Qué instrumento se emplea en laboratorio para medir el valor calórico bruto (calor de combustión) de un alimento?",
+    "opciones": [
+      "El espirómetro portátil",
+      "La bomba calorimétrica",
+      "El plicómetro cutáneo",
+      "El bioimpedanciómetro"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.23. ¿Por qué el valor energético fisiológico de las proteínas en el organismo (4 kcal/g) es menor que su calor de combustión en bomba calorimétrica (~5,65 kcal/g)?",
+    "opciones": [
+      "Porque las proteínas no se absorben en el intestino",
+      "Porque el cuerpo solo aprovecha las proteínas durante el sueño",
+      "Porque el nitrógeno de las proteínas no se oxida completamente y se excreta principalmente en forma de urea por la orina, además de las pérdidas digestivas",
+      "Porque las proteínas contienen un 50% de fibra insoluble"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.24. ¿Cuántas kcal aporta aproximadamente la fibra fermentable según el Reglamento europeo de etiquetado nutricional?",
+    "opciones": [
+      "0 kcal/g en todos los casos",
+      "4 kcal/g",
+      "7 kcal/g",
+      "2 kcal/g"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.25. ¿Qué energía total aporta un alimento que contiene 20 g de hidratos de carbono, 10 g de proteínas y 5 g de grasas?",
+    "opciones": [
+      "165 kcal",
+      "140 kcal",
+      "215 kcal",
+      "190 kcal"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.26. ¿Qué ocurre cuando existe un balance energético positivo mantenido en el tiempo?",
+    "opciones": [
+      "El peso corporal disminuye progresivamente",
+      "La ingesta energética supera al gasto energético y el exceso se almacena principalmente en forma de grasa corporal, aumentando el peso",
+      "El peso corporal se mantiene exactamente constante",
+      "Se detiene la tasa metabólica basal"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.27. ¿Cuáles son los tres componentes principales del Gasto Energético Total (GET) en un adulto sano?",
+    "opciones": [
+      "Ingesta de agua, sueño y sudoración",
+      "Anabolismo, catabolismo y respiración",
+      "Gasto Energético Basal (GEB/TMB), Efecto Térmico de los Alimentos (ETA/TID) y Gasto por Actividad Física (GAF)",
+      "Peso neto, peso bruto y porción comestible"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.28. ¿Qué componente representa habitualmente la mayor proporción (60%–75%) del Gasto Energético Total en una persona sedentaria o moderadamente activa?",
+    "opciones": [
+      "El Efecto Térmico de los Alimentos (ETA)",
+      "La actividad física programada",
+      "La termorregulación por frío extremo",
+      "El Gasto Energético Basal (GEB) o Tasa Metabólica Basal (TMB)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.29. ¿Qué mide exactamente la Tasa Metabólica Basal (TMB)?",
+    "opciones": [
+      "La energía mínima necesaria para mantener las funciones vitales del organismo en reposo absoluto, ayuno de 10-12 horas y ambiente termoneutro",
+      "La energía consumida durante una hora de carrera continua",
+      "El gasto energético exclusivamente de la digestión",
+      "Las calorías máximas que se pueden ingerir en una comida"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.30. ¿Cuál es la diferencia práctica entre Gasto Energético Basal (GEB) y Gasto Energético en Reposo (GER)?",
+    "opciones": [
+      "El GEB es siempre un 50% mayor que el GER",
+      "El GER se mide en condiciones menos estrictas de ayuno y reposo que el GEB, resultando aproximadamente un 10% superior al GEB",
+      "El GER solo se calcula en niños y el GEB solo en ancianos",
+      "Son dos formas de medir únicamente el gasto deportivo"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.31. ¿Qué factor fisiológico es el principal determinante individual de la Tasa Metabólica Basal?",
+    "opciones": [
+      "El color del cabello y los ojos",
+      "La cantidad de grasa subcutánea exclusivamente",
+      "La masa libre de grasa (masa magra o tejido metabólicamente activo)",
+      "El número de comidas realizadas el día anterior"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.32. ¿Cómo influye la edad adulta avanzada sobre la Tasa Metabólica Basal?",
+    "opciones": [
+      "La aumenta progresivamente cada década",
+      "La mantiene idéntica desde los 20 hasta los 90 años",
+      "La duplica a partir de los 65 años",
+      "La disminuye progresivamente, en gran parte por la pérdida de masa muscular (sarcopenia)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.33. ¿Por qué los hombres suelen presentar una Tasa Metabólica Basal ligeramente superior a la de las mujeres de igual peso?",
+    "opciones": [
+      "Porque suelen tener una mayor proporción de masa muscular (masa magra) y menor porcentaje de grasa corporal",
+      "Porque digieren los alimentos el doble de rápido",
+      "Porque su temperatura corporal normal es 2 °C más alta",
+      "Porque no presentan efecto térmico de los alimentos"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.34. ¿Qué situaciones fisiológicas o patológicas INCREMENTAN la Tasa Metabólica Basal?",
+    "opciones": [
+      "El ayuno prolongado y el hipotiroidismo",
+      "La fiebre, el hipertiroidismo, el embarazo, la lactancia y el crecimiento",
+      "El sueño profundo y el reposo en cama prolongado",
+      "La desnutrición severa crónica"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.35. ¿Qué es el Efecto Térmico de los Alimentos (ETA) o Termogénesis Inducida por la Dieta (TID)?",
+    "opciones": [
+      "El calor que desprende la cocina al preparar los alimentos",
+      "La temperatura a la que se sirve un plato caliente",
+      "El gasto energético adicional necesario para digerir, absorber, transportar y metabolizar los nutrientes ingeridos (aprox. 10% del GET)",
+      "La energía perdida exclusivamente por sudoración"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.36. ¿Qué macronutriente genera el mayor Efecto Térmico de los Alimentos (mayor gasto energético en su digestión y metabolismo)?",
+    "opciones": [
+      "Los lípidos o grasas (0%–3%)",
+      "El agua (0%)",
+      "Los hidratos de carbono simples (5%–10%)",
+      "Las proteínas (20%–30%)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.37. ¿Qué componente del Gasto Energético Total es el más variable y modificable de forma voluntaria?",
+    "opciones": [
+      "El gasto energético por actividad física",
+      "La tasa metabólica basal",
+      "El efecto térmico de los alimentos",
+      "El gasto de la respiración celular en reposo"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.38. ¿En qué consiste la calorimetría directa para medir el gasto energético?",
+    "opciones": [
+      "En estimar las calorías mediante una encuesta de recuerdo de 24 horas",
+      "En medir directamente el calor disipado por el cuerpo humano dentro de una cámara calorimétrica aislada",
+      "En calcular el consumo de oxígeno mediante una mascarilla",
+      "En aplicar la fórmula matemática de Harris-Benedict"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.39. ¿En qué se basa la calorimetría indirecta?",
+    "opciones": [
+      "En pesar el alimento antes y después de cocinarlo",
+      "En medir la temperatura de la piel con un termómetro infrarrojo",
+      "En medir el consumo de oxígeno (O2) y la producción de dióxido de carbono (CO2) para calcular el gasto energético",
+      "En medir la frecuencia cardíaca únicamente durante el sueño"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.40. ¿Cómo se define el Cociente Respiratorio (CR)?",
+    "opciones": [
+      "La relación entre la frecuencia cardíaca y la frecuencia respiratoria",
+      "La relación entre el oxígeno consumido y el peso corporal (O2 / kg)",
+      "El porcentaje de proteínas oxidadas en 24 horas",
+      "La relación entre el volumen de CO2 producido y el volumen de O2 consumido (VCO2 / VO2)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.41. ¿Entre qué valores suele situarse el Cociente Respiratorio (CR) en una dieta mixta habitual?",
+    "opciones": [
+      "Entre 0,7 y 1",
+      "Entre 1,5 y 2,5",
+      "Entre 0,1 y 0,4",
+      "Exactamente 4,18"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.42. ¿Qué sustrato energético se está oxidando predominantemente cuando el Cociente Respiratorio (CR) es igual a 1,0 frente a cuando es 0,7?",
+    "opciones": [
+      "CR = 1,0 indica oxidación de grasas y CR = 0,7 indica oxidación de hidratos de carbono",
+      "CR = 1,0 indica oxidación de hidratos de carbono y CR = 0,7 indica oxidación de grasas",
+      "Ambos valores indican oxidación exclusiva de proteínas",
+      "CR = 1,0 indica ausencia total de respiración celular"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.43. ¿Por qué técnicas como la calorimetría directa o el agua doblemente marcada se usan poco en la consulta dietética diaria?",
+    "opciones": [
+      "Porque son completamente inexactas",
+      "Porque están prohibidas en adultos sanos",
+      "Debido a su elevada complejidad técnica y alto coste económico",
+      "Porque solo miden el agua corporal"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.44. ¿Qué variables se utilizan habitualmente en las ecuaciones predictivas del GEB como Harris-Benedict o Mifflin-St Jeor?",
+    "opciones": [
+      "Únicamente la edad y el grupo sanguíneo",
+      "Solo el peso y el número de horas de sueño",
+      "El colesterol sanguíneo, la tensión arterial y la talla",
+      "Sexo, peso, talla (altura) y edad"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.45. En el cálculo del Gasto Energético Total (GET) mediante ecuaciones predictivas, ¿qué se hace una vez estimada la Tasa Metabólica Basal (TMB)?",
+    "opciones": [
+      "Se multiplica la TMB por el Factor de Actividad Física (FA) correspondiente al nivel de actividad del individuo",
+      "Se divide la TMB entre la edad del paciente",
+      "Se resta el peso corporal a la TMB",
+      "Se multiplica la TMB siempre por 4,184"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.46. Según la ecuación clásica de Harris-Benedict para hombres (66,5 + 13,75·P + 5·T(cm) - 6,78·E), ¿cuál es aproximadamente la TMB del Sr. Pérez (42 años, 175 cm, 80 kg)?",
+    "opciones": [
+      "Aproximadamente 1.250 kcal/día",
+      "Aproximadamente 1.757 kcal/día",
+      "Aproximadamente 2.650 kcal/día",
+      "Aproximadamente 980 kcal/día"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.47. Si el Sr. Pérez camina a buen ritmo de 3 a 5 días a la semana, ¿qué nivel de Factor de Actividad Física (escala Harris-Benedict) le corresponde?",
+    "opciones": [
+      "Sedentario (1,2)",
+      "Muy intenso / atleta profesional (1,9)",
+      "Actividad moderada (1,55)",
+      "Reposo absoluto en cama (1,0)"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.48. ¿Qué es el perfil calórico de una dieta?",
+    "opciones": [
+      "El número total de comidas repartidas a lo largo del día",
+      "La lista de alimentos ordenados de menor a mayor precio",
+      "El peso total en gramos de todos los alimentos ingeridos",
+      "El porcentaje de energía total que aporta cada uno de los macronutrientes (hidratos de carbono, proteínas y lípidos)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.49. ¿Cuál es la distribución estándar recomendada del perfil calórico en una dieta equilibrada para adultos sanos?",
+    "opciones": [
+      "Hidratos de carbono: 50%–55%; Lípidos: 30%–35%; Proteínas: 10%–15%",
+      "Hidratos de carbono: 20%–25%; Lípidos: 50%–55%; Proteínas: 25%–30%",
+      "Hidratos de carbono: 75%–80%; Lípidos: 10%; Proteínas: 10%",
+      "Hidratos de carbono: 33%; Lípidos: 33%; Proteínas: 34%"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 3",
+    "pregunta": "3.50. En una dieta de 2.000 kcal diarias con un perfil calórico de 50% hidratos de carbono, 15% proteínas y 35% lípidos, ¿cuántos gramos de cada macronutriente corresponden?",
+    "opciones": [
+      "100 g de HC, 150 g de proteínas y 100 g de lípidos",
+      "250 g de HC, 75 g de proteínas y ~77,8 g de lípidos",
+      "500 g de HC, 300 g de proteínas y 700 g de lípidos",
+      "200 g de HC, 50 g de proteínas y 120 g de lípidos"
+    ],
+    "correcta": 1
   }
     
 
