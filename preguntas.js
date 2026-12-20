@@ -3413,6 +3413,611 @@ const BBDD_PREGUNTAS = [
       "Porque sin suplementos deportivos es imposible cubrir 1,5 g/kg/día con la dieta"
     ],
     "correcta": 0
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.1. En relación a las vitaminas liposolubles…",
+    "opciones": [
+      "Incluyen las vitaminas del grupo B, entre otras.",
+      "No se excretan por la orina; se excretan con las heces a través de la bilis.",
+      "Contienen nitrógeno en su composición.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.2. La vitamina que incluye los compuestos con actividad biológica del retinol (retinoides) es la vitamina…",
+    "opciones": [
+      "A.",
+      "D.",
+      "E.",
+      "K."
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.3. Los tocoferoles y tocotrienoles son compuestos que engloba la vitamina…",
+    "opciones": [
+      "A.",
+      "D.",
+      "E.",
+      "K."
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.4. En relación a las fuentes alimentarias de la vitamina K…",
+    "opciones": [
+      "Es tóxica a partir de una dosis 10 veces superior a la IDR.",
+      "La principal fuente natural es la síntesis cutánea, a partir de un precursor que se encuentra en la piel (7-dehidrocolesterol) por exposición al sol.",
+      "Se encuentra de forma natural en muchos alimentos, sobre todo vegetales como legumbres, verduras de hojas verdes (espinaca, brócoli, lechuga, col), … y alimentos de origen animal.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.5. En relación a la vitamina B2 (riboflavina)…",
+    "opciones": [
+      "Es sensible a la luz y resistente al calor.",
+      "Interviene en la liberación de energía de glúcidos, lípidos y proteínas.",
+      "Favorece una correcta salud visual y de la piel. Sensible a la luz y resistente al calor.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.6. El cromo (Cr), molibdeno (Mo) y manganeso (Mn) son ejemplos de…",
+    "opciones": [
+      "Microminerales.",
+      "Oligoelementos o minerales ultratraza.",
+      "Macrominerales.",
+      "Elementos traza."
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.7. En relación al magnesio…",
+    "opciones": [
+      "El exceso no se suele relacionar con efectos adversos graves.",
+      "Es el segundo macromineral más abundante en el cuerpo humano.",
+      "Su deficiencia es común.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.8. La ingesta recomendada de potasio es…",
+    "opciones": [
+      "500-2000 mg/día.",
+      "1000-2500 mg/día.",
+      "2600-3500 mg/día.",
+      "3500-5000 mg/día."
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.9. En relación al hierro…",
+    "opciones": [
+      "Su deficiencia es muy rara.",
+      "La mayor parte se localiza en la glándula tiroides (más del 75%), y el resto se distribuye por el cuerpo (en la sangre, mucosa gástrica y en las glándulas mamarias durante la lactancia).",
+      "En caso de exceso, se acumula en diferentes órganos y tejidos, pudiendo desembocar en la enfermedad de Wilson.",
+      "Ninguna de las respuestas anteriores es correcta."
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.10. La mayor fuente de flúor se encuentra en…",
+    "opciones": [
+      "Vísceras.",
+      "El agua potable.",
+      "Legumbres.",
+      "Lácteos."
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.11. ¿Qué son las vitaminas desde el punto de vista químico y nutricional?",
+    "opciones": [
+      "Sustancias orgánicas complejas, biológicamente activas y necesarias en pequeñas cantidades, que en su mayoría deben aportarse a través de la dieta",
+      "Macronutrientes energéticos que aportan 4 kcal por gramo",
+      "Compuestos inorgánicos que el organismo sintetiza siempre en cantidades suficientes",
+      "Proteínas estructurales de elevado peso molecular"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.12. ¿Qué elementos fisiológicos y dietéticos son necesarios para absorber adecuadamente las vitaminas liposolubles (A, D, E y K)?",
+    "opciones": [
+      "Únicamente agua y ácido clorhídrico en el estómago",
+      "Grasa alimentaria, enzimas pancreáticas y bilis, pasando al sistema linfático unidas a quilomicrones o proteínas plasmáticas",
+      "Exclusivamente fibra insoluble y amilasa salival",
+      "Un entorno libre de lípidos para evitar su precipitación"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.13. ¿Dónde suelen almacenarse principalmente las vitaminas liposolubles una vez absorbidas (especialmente la vitamina A y E)?",
+    "opciones": [
+      "En los glóbulos rojos y el plasma exclusivamente",
+      "En los huesos y el esmalte dental",
+      "En el hígado, el tejido adiposo y el músculo",
+      "No se almacenan y se eliminan de inmediato por la orina"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.14. ¿Cuál es la equivalencia correcta en Unidades Internacionales (UI) de las vitaminas A, D y E según la Tabla 1 del Tema 7?",
+    "opciones": [
+      "1 eq. retinol = 40 UI; 1 μg calciferol = 3,3 UI; 1 μg α-tocoferol = 10 UI",
+      "1 eq. retinol = 100 UI; 1 μg calciferol = 1,5 UI; 1 μg α-tocoferol = 40 UI",
+      "Todas las vitaminas liposolubles equivalen exactamente a 10 UI por microgramo",
+      "1 eq. retinol = 3,3 UI; 1 μg de calciferol = 40 UI; 1 μg de α-tocoferol = 1,5 UI"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.15. Además de su papel en el sistema inmunitario, piel, mucosas, crecimiento y reproducción, ¿qué función básica desempeña la vitamina A?",
+    "opciones": [
+      "Es esencial en la visión (prevención de la ceguera nocturna) y posee actividad antioxidante",
+      "Sintetiza directamente los factores de coagulación sanguínea",
+      "Regula la bomba de sodio-potasio en las neuronas",
+      "Actúa como principal anión extracelular"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.16. ¿Cómo se encuentran los precursores de la vitamina A en alimentos vegetales y qué características de estabilidad presentan el retinol y los carotenos?",
+    "opciones": [
+      "En forma de filoquinona; son completamente resistentes al calor y al oxígeno",
+      "En forma de carotenoides (β-carotenos con actividad provitamina A); tanto el retinol como los carotenos son termolábiles y sensibles a la oxidación",
+      "En forma de ergocalciferol; solo se degradan en medio alcalino",
+      "En forma de menadiona; son estables a cualquier temperatura"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.17. ¿Qué nombres químicos corresponden a la vitamina D2 y a la vitamina D3?",
+    "opciones": [
+      "Filoquinona (D2) y menaquinona (D3)",
+      "Tocoferol (D2) y tocotrienol (D3)",
+      "Ergocalciferol (D2) y colecalciferol (D3)",
+      "Ácido nicotínico (D2) y nicotinamida (D3)"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.18. Según las recomendaciones dietéticas del Tema 7, ¿en qué grupo de población son más elevadas las necesidades de vitamina D?",
+    "opciones": [
+      "En bebés de hasta 12 meses (10 μg o 400 UI)",
+      "En niños de 1 a 3 años exclusivamente",
+      "En adultos jóvenes de 20 a 30 años (5 μg)",
+      "En adultos mayores de 70 años (20 μg o 800 UI)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.19. ¿Con qué mineral actúa sinérgicamente la vitamina E como antioxidante y a utilizar qué otra vitamina ayuda al organismo?",
+    "opciones": [
+      "Actúa sinérgicamente con el selenio como antioxidante y ayuda al cuerpo a utilizar la vitamina K",
+      "Actúa sinérgicamente con el sodio y ayuda a utilizar la vitamina B12",
+      "Actúa sinérgicamente con el flúor y ayuda a utilizar la vitamina B1",
+      "Actúa sinérgicamente con el cloro y ayuda a utilizar la biotina"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.20. ¿Cuáles son las tres formas de la vitamina K y cuál es el origen de cada una?",
+    "opciones": [
+      "K1 (animal), K2 (sintética) y K3 (vegetal)",
+      "K1 filoquinona (origen vegetal), K2 menaquinona (microbiota endógena y origen animal) y K3 menadiona (sintética)",
+      "K1 retinol (vegetal), K2 calciferol (animal) y K3 tocoferol (microbiota)",
+      "K1 biotina (microbiota), K2 folato (vegetal) y K3 cobalamina (animal)"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.21. ¿Cuáles son las dos funciones fisiológicas principales de la vitamina K y a partir de qué dosis resulta tóxica?",
+    "opciones": [
+      "Visión nocturna y síntesis de colágeno; tóxica a partir de 2 veces la IDR",
+      "Metabolismo de glúcidos y transmisión nerviosa; tóxica a partir de 5 veces la IDR",
+      "Síntesis de factores de coagulación y metabolismo óseo (proteínas fijadoras de calcio); tóxica a partir de una dosis 100 veces superior a la IDR",
+      "Absorción de hierro no hemo y equilibrio hídrico; nunca es tóxica"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.22. ¿Qué vitaminas hidrosolubles es capaz de sintetizar nuestra microbiota intestinal (aunque en cantidades insuficientes para cubrir las necesidades diarias)?",
+    "opciones": [
+      "Vitaminas A, D y E",
+      "Únicamente vitamina C y vitamina B12",
+      "Solo ácido fólico y niacina",
+      "Tiamina (B1), riboflavina (B2) y biotina (B7/B8)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.23. ¿Qué función cumple la vitamina B1 (tiamina) y a qué factores es sensible?",
+    "opciones": [
+      "Interviene en el metabolismo energético de los hidratos de carbono y la transmisión nerviosa; es termolábil y sensible a la oxidación y a los sulfitos",
+      "Participa en la coagulación sanguínea; es completamente estable al calor y a los sulfitos",
+      "Forma parte de la hemoglobina; solo es sensible a las radiaciones UV",
+      "Regula la absorción del calcio; es resistente a la oxidación"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.24. ¿En qué dos formas químicas se presenta la vitamina B3 (niacina), a partir de qué aminoácido puede sintetizarse y de qué coenzimas forma parte?",
+    "opciones": [
+      "Piridoxina y piridoxal; a partir de lisina; forma parte de la coenzima A",
+      "Ácido nicotínico y nicotinamida; a partir del triptófano; forma parte de las coenzimas NAD y NADP",
+      "Ácido ascórbico y dehidroascórbico; a partir de metionina; forma parte del citocromo",
+      "Filoquinona y menaquinona; a partir de alanina; forma parte del ATP"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.25. ¿Qué vitamina hidrosoluble es un componente fundamental de la coenzima A y participa en la síntesis de neurotransmisores, hormonas esteroideas y ácidos grasos?",
+    "opciones": [
+      "Vitamina B1 (tiamina)",
+      "Vitamina B9 (ácido fólico)",
+      "Vitamina B5 (ácido pantoténico)",
+      "Vitamina C (ácido ascórbico)"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.26. ¿Qué vitamina actúa como cofactor clave en el metabolismo de proteínas y aminoácidos, en la síntesis de hemoglobina y en la conversión de triptófano a niacina y serotonina?",
+    "opciones": [
+      "Vitamina B2 (riboflavina)",
+      "Vitamina B7 (biotina)",
+      "Vitamina K (filoquinona)",
+      "Vitamina B6 (piridoxina)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.27. ¿Qué característica de estabilidad define a la vitamina B7, B8 o H (biotina) y en qué rutas metabólicas actúa como cofactor?",
+    "opciones": [
+      "Es estable a alta temperatura pero se degrada con radiaciones UV; participa en la síntesis de ácidos grasos, gluconeogénesis y metabolismo de aminoácidos",
+      "Se destruye inmediatamente con el calor pero resiste las radiaciones UV; solo actúa en la visión",
+      "Es soluble únicamente en lípidos; participa en la síntesis de colágeno",
+      "Se degrada con sulfitos; interviene exclusivamente en la coagulación"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.28. ¿Por qué es especialmente esencial la vitamina B9 (ácido fólico o folato) durante el embarazo y qué estabilidad presenta?",
+    "opciones": [
+      "Porque regula la tensión arterial; es muy resistente al calor y al oxígeno",
+      "Porque es esencial para la síntesis de ADN, células sanguíneas y células de división rápida; es muy sensible al calor, la luz y el oxígeno",
+      "Porque impide la absorción de calcio; es estable en el cocinado prolongado",
+      "Porque sustituye a la vitamina D en la mineralización ósea"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.29. ¿Qué tipo de anemia produce la deficiencia de vitamina B12 (cobalamina) y cómo se comporta esta vitamina frente a la temperatura?",
+    "opciones": [
+      "Anemia ferropénica; se destruye por completo a temperatura ambiente",
+      "Anemia hemolítica; es muy termolábil",
+      "Anemia perniciosa; es sensible a la luz y a la oxidación, pero resiste la temperatura de forma considerable",
+      "No interviene en la hematopoyesis ni en el sistema nervioso"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.30. ¿En qué dos formas se encuentra la vitamina C en la naturaleza y sobre qué mineral potencia la absorción intestinal?",
+    "opciones": [
+      "Retinol y caroteno; potencia la absorción de cobre",
+      "Tocoferol y tocotrienol; potencia la absorción de calcio",
+      "Ácido nicotínico y nicotinamida; potencia la absorción de sodio",
+      "Ácido ascórbico (reducida) y ácido dehidroascórbico (oxidada); potencia la absorción intestinal de hierro no hemo"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.31. Según sus ingestas recomendadas (IR), ¿cómo se clasifican los minerales en tres grandes grupos?",
+    "opciones": [
+      "Macrominerales (IR > 100 mg/día), microminerales o elementos traza (IR entre 1 y 100 mg/día) y oligoelementos o minerales ultratraza (IR < 1 mg/día)",
+      "Macrominerales (> 10 g/día), microminerales (1-10 g/día) y oligoelementos (< 1 g/día)",
+      "Minerales orgánicos, minerales liposolubles y minerales hidrosolubles",
+      "Minerales primarios, secundarios y terciarios según su peso atómico"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.32. ¿Qué grupo de minerales incluye el plomo (Pb), mercurio (Hg), arsénico (As), litio (Li) y aluminio (Al) en algunas clasificaciones?",
+    "opciones": [
+      "Macrominerales esenciales",
+      "Elementos contaminantes",
+      "Electrolitos intracelulares",
+      "Cofactores vitamínicos"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.33. ¿Cuál es la IDR general de calcio y en qué etapas de la vida aumentan más sus requerimientos?",
+    "opciones": [
+      "IDR de 100-300 mg/día; aumentan solo en adultos sedentarios",
+      "IDR de 350-420 mg/día; disminuyen durante el crecimiento",
+      "IDR de 800-1.500 mg/día; son más elevados en crecimiento (800 mg niños, 1.300 mg jóvenes) y en embarazo y lactancia (1.400-1.500 mg/día)",
+      "No existen recomendaciones establecidas para el calcio"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.34. ¿Cuál es la IDR del fósforo y cuál es la relación óptima entre calcio y fósforo (Ca/P) en una dieta equilibrada?",
+    "opciones": [
+      "IDR: 200 mg/día; relación Ca/P óptima de 5/1",
+      "IDR: 2.000 mg/día; relación Ca/P óptima de 1/5",
+      "IDR: 350 mg/día; no existe interacción entre calcio y fósforo",
+      "IDR: 700 mg/día; relación óptima Ca/P de 1,3/1, ya que un exceso de fósforo puede reducir los niveles de calcio y afectar al hueso"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.35. ¿Cuál es la IDR del magnesio, dónde se localiza mayoritariamente en el organismo y qué alimentos vegetales destacan como fuente?",
+    "opciones": [
+      "IDR: 350-420 mg/día; se encuentra mayormente en el hueso (y músculo); destaca en vegetales de hojas verdes (forma parte de la clorofila), legumbres, frutos secos y semillas",
+      "IDR: 50-70 μg/día; se almacena solo en la tiroides; destaca en aceites refinados",
+      "IDR: 2.600-3.500 mg/día; se localiza solo en la sangre; destaca en la carne roja",
+      "IDR: 1-4 mg/día; se almacena en el cabello; destaca en la leche desnatada"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.36. ¿Qué particularidad presenta el azufre (S) respecto a sus ingestas recomendadas y en qué alimentos se encuentra?",
+    "opciones": [
+      "Requiere suplementación obligatoria de 1.500 mg/día en adultos",
+      "No se han establecido cantidades recomendadas porque una dieta con contenido proteico normal cubre las necesidades; está en proteínas animales, legumbres, ajo, cebolla y aditivos sulfitos",
+      "Solo se encuentra en el agua potable de mineralización débil",
+      "Su deficiencia es la causa principal de bocio en España"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.37. ¿Qué papel desempeñan los tres electrolitos principales (sodio, cloro y potasio) en cuanto a su ubicación en los compartimentos corporales?",
+    "opciones": [
+      "Sodio: anión intracelular; Cloro: catión intracelular; Potasio: anión extracelular",
+      "Los tres son cationes exclusivos del interior de la célula",
+      "Sodio: catión más abundante del medio extracelular; Cloro: principal anión extracelular; Potasio: principal catión intracelular",
+      "Sodio y potasio son aniones extracelulares; Cloro es catión intracelular"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.38. ¿Cuál es la ingesta recomendada de sodio (Na), cuál es el límite máximo de sal fijado por la OMS y qué produce su consumo excesivo?",
+    "opciones": [
+      "IDR de 3.500-5.000 mg/día; OMS < 15 g sal/día; su exceso provoca hipotensión",
+      "IDR de 10-18 mg/día; OMS < 1 g sal/día; su exceso causa anemia",
+      "IDR de 2.600-3.500 mg/día; OMS < 10 g sal/día; su exceso mejora la función renal",
+      "IDR de 500-2.000 mg/día; OMS no superar 5 g/día de sal (> 2 g/día de Na); su exceso produce retención hídrica, aumento de tensión arterial y mayor riesgo cardio y cerebrovascular"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.39. ¿Qué función digestiva esencial cumple el cloro (Cl) y cuál es su ingesta recomendada aproximada?",
+    "opciones": [
+      "Participa en la formación de ácido clorhídrico (básico en la digestión) y en la regulación del pH y presión osmótica; IDR aproximada de 1,8-2,3 g/día",
+      "Activa la amilasa salival exclusivamente; IDR de 50 μg/día",
+      "Emulsiona las grasas en la vesícula biliar; IDR de 10 g/día",
+      "Sintetiza la insulina pancreática; IDR de 100 mg/día"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.40. ¿Qué consecuencias clínicas puede provocar un exceso de potasio en sangre (hipercalemia o hiperpotasemia)?",
+    "opciones": [
+      "Únicamente caries dental leve",
+      "Síntomas leves o graves que incluyen dificultad respiratoria, dolor torácico y arritmias",
+      "Aumento de la pigmentación cutánea",
+      "Ningún efecto adverso en el sistema cardiovascular"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.41. ¿Qué diferencia existe entre el hierro hemo y el hierro no hemo respecto a su origen y absorción?",
+    "opciones": [
+      "El hierro no hemo es de origen animal y se absorbe mejor que el hierro hemo",
+      "Ambos se absorben exactamente en la misma proporción (50%)",
+      "El hierro hemo (origen animal: sangre, vísceras, carnes, pescados) se absorbe más (> 20%) que el hierro no hemo (sobre todo origen vegetal: legumbres, frutos secos, verduras)",
+      "El hierro hemo solo existe en las espinacas y las lentejas"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.42. ¿Qué sustancias o prácticas dietéticas dificultan la absorción del hierro y cuáles potencian la absorción del hierro no hemo?",
+    "opciones": [
+      "La vitamina C dificulta su absorción y el té la potencia",
+      "El remojo de legumbres impide su absorción y el café la duplica",
+      "El calcio potencia su absorción y las carnes magras la bloquean",
+      "Dificultan su asimilación el exceso de calcio, los taninos del té y vino, el café y el cacao; la potencian la vitamina C y técnicas como el remojo de legumbres"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.43. ¿Cuáles son las ingestas recomendadas de hierro (Fe) y de cinc (Zn) según el Tema 7?",
+    "opciones": [
+      "Fe: 10-18 mg/día (en embarazadas hasta 27 mg/día); Zn: 8-12 mg/día (valores superiores en lactancia)",
+      "Fe: 1-2 mg/día; Zn: 500-700 mg/día",
+      "Fe: 100-150 mg/día; Zn: 55-70 μg/día",
+      "Fe: 55-70 μg/día; Zn: 1-4 mg/día"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.44. ¿Qué dos enfermedades genéticas se relacionan respectivamente con la incapacidad para transportar cobre y con el exceso/acumulación de cobre en órganos y tejidos?",
+    "opciones": [
+      "Enfermedad de Keshan (deficiencia) y enfermedad de Kashin-Beck (exceso)",
+      "Enfermedad de Menkes (incapacidad para transportarlo) y enfermedad de Wilson (acumulación por exceso)",
+      "Escorbuto (deficiencia) y pelagra (exceso)",
+      "Raquitismo (deficiencia) y osteomalacia (exceso)"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.45. ¿Qué compuestos o nutrientes dificultan la absorción del cobre (Cu)?",
+    "opciones": [
+      "Únicamente los ácidos grasos omega-3",
+      "El sodio, el potasio y el cloro",
+      "La vitamina C, los fosfatos, la fibra, el cadmio y el bicarbonato cálcico",
+      "Las proteínas de origen animal exclusivamente"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.46. ¿Cuál es la mejor estrategia dietética para asegurar una ingesta adecuada de yodo (I) y cuál es su ingesta recomendada?",
+    "opciones": [
+      "Evitar pescados y mariscos; IDR de 10-18 mg/día",
+      "Consumir solo cereales refinados; IDR de 1-4 mg/día",
+      "Tomar suplementos de hierro; IDR de 55-70 μg/día",
+      "Utilizar sal yodada (además de animales marinos); IDR de 110-150 μg/día (hasta 200 μg/día en embarazadas y madres lactantes)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.47. ¿Qué enfermedades se asocian a la deficiencia de selenio (Se) en población infantil y en adolescentes respectivamente?",
+    "opciones": [
+      "Enfermedad de Keshan (cardíaca en población infantil) y enfermedad de Kashin-Beck (rigidez, dolor articular y osteoartritis en adolescentes)",
+      "Enfermedad de Menkes y enfermedad de Wilson",
+      "Anemia perniciosa y escorbuto",
+      "Ceguera nocturna y raquitismo"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.48. ¿Con qué enzima y vitamina actúa el selenio (Se) como antioxidante, y cuál es su ingesta recomendada?",
+    "opciones": [
+      "Con la amilasa pancreática y la vitamina K; IDR de 10-18 mg/día",
+      "Con la enzima glutatión peroxidasa y la vitamina E; IDR de 55-70 μg/día",
+      "Con el citocromo oxidasa y la vitamina B12; IDR de 1-1,5 mg/día",
+      "Con la pepsina gástrica y la vitamina D; IDR de 200 μg/día"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.49. ¿Qué función metabólica destaca en el cromo (Cr) y qué provoca su deficiencia?",
+    "opciones": [
+      "Forma parte de la vitamina B12; su deficiencia produce anemia perniciosa",
+      "Regula la coagulación; su deficiencia provoca hemorragias",
+      "Interviene en el metabolismo de glúcidos y lípidos (puede bajar el c-LDL y subir el c-HDL); su deficiencia produce intolerancia a la glucosa y alteración del metabolismo lipídico",
+      "Forma el esmalte dental; su deficiencia provoca caries"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.50. ¿De qué vitamina forma parte el cobalto (Co) y por qué es esencial en el organismo?",
+    "opciones": [
+      "Forma parte de la vitamina A y es esencial para la visión",
+      "Forma parte de la vitamina C y sintetiza colágeno",
+      "Forma parte de la vitamina E y previene la hemólisis",
+      "Forma parte de la vitamina B12, estabiliza el ADN, participa en la síntesis de metionina y oxidación de ácidos grasos, y es esencial en la maduración de los eritrocitos"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.51. ¿Qué síntomas característicos se han observado cuando el manganeso (Mn) se acumula en exceso en el sistema nervioso central y en el hígado?",
+    "opciones": [
+      "Síntomas semejantes a la enfermedad de Parkinson",
+      "Bocio e hipotiroidismo agudo",
+      "Ceguera nocturna reversible",
+      "Hipercloremia y cálculos renales"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.52. ¿Con qué otros minerales presenta una interacción importante el molibdeno (Mo) y cuál es su ingesta recomendada?",
+    "opciones": [
+      "Con el sodio y el cloro; IDR de 2-3 g/día",
+      "Con el cobre y el hierro (además de formar parte de enzimas de oxidación-reducción); IDR de 50 a 350 μg/día",
+      "Con el flúor y el calcio; IDR de 700 mg/día",
+      "Con el potasio y el magnesio; IDR de 15-35 mg/día"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.53. ¿Por qué se considera al silicio (Si) un oligoelemento esencial y con qué trastornos se relaciona su déficit?",
+    "opciones": [
+      "Porque regula la tiroides; su déficit produce bocio",
+      "Porque transporta oxígeno en la sangre; su déficit produce anemia ferropénica",
+      "Porque concierne a moléculas como colágeno, elastina y glucosaminoglicanos (hueso, cartílago, piel) y ayuda a asimilar Mg, Ca y vitamina D; su déficit se relaciona con trastornos articulares",
+      "Porque inhibe la síntesis de colesterol; su déficit produce hipercolesterolemia"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.54. ¿Qué posibles funciones se atribuyen al vanadio (V) en los estudios nutricionales actuales?",
+    "opciones": [
+      "Actuar como componente de la vitamina K",
+      "Sustituir al potasio en el medio intracelular",
+      "Aumentar la producción de ácido clorhídrico en el estómago",
+      "Controlar la bomba de Na-K celular e inhibir la síntesis de colesterol (ingesta estimada de 1-2 mg/día)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 7",
+    "pregunta": "7.55. ¿Qué efectos beneficiosos y qué riesgos por exceso presenta el níquel (Ni) según el Tema 7?",
+    "opciones": [
+      "Forma parte de metaloenzimas y aumenta la absorción de Fe3+; su exceso puede causar toxicidad, dermatitis por contacto, alteraciones orgánicas y mayor riesgo de cáncer de pulmón y nariz",
+      "Es el principal catión extracelular; su exceso solo causa diarrea leve",
+      "Aumenta los niveles de estrógenos; tiene un límite superior de 20 mg/día sin toxicidad respiratoria",
+      "No cumple ninguna función en metaloenzimas y no presenta toxicidad en exceso"
+    ],
+    "correcta": 0
   }
     
 
