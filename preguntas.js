@@ -2809,6 +2809,610 @@ const BBDD_PREGUNTAS = [
       "Con el aumento de la fibrinólisis protectora"
     ],
     "correcta": 1
+  },{
+    "tema": "Unidad 6",
+    "pregunta": "6.1. Las proteínas…",
+    "opciones": [
+      "Están compuestas por C, H, O y N, aunque también pueden contener otros elementos.",
+      "Se forman por la unión de aminoácidos mediante enlace peptídico.",
+      "Son biomoléculas de elevado peso molecular (macromoléculas).",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.2. La conformación beta (β) forma parte de la estructura…",
+    "opciones": [
+      "Primaria de las proteínas.",
+      "Secundaria de las proteínas.",
+      "Terciaria de las proteínas.",
+      "Cuaternaria de las proteínas."
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.3. En relación a los aminoácidos…",
+    "opciones": [
+      "Los aminoácidos fenilalanina, leucina, lisina y metionina pertenecen al grupo de aminoácidos no esenciales.",
+      "Los aminoácidos alanina, asparagina, ácido aspártico y ácido glutámico pertenecen al grupo de aminoácidos esenciales.",
+      "La histidina, serina y triptófano pertenecen al grupo de aminoácidos no esenciales.",
+      "Ninguna de las respuestas anteriores es correcta."
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.4. Según su forma tridimensional, las proteínas se diferencian en…",
+    "opciones": [
+      "Esenciales o indispensables, condicionalmente esenciales y no esenciales o dispensables.",
+      "Proteínas fibrosas, globulares y mixtas.",
+      "Proteínas completas e incompletas.",
+      "Proteínas simples u holoproteínas y proteínas conjugadas o heteroproteínas."
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.5. En relación a las esferoproteínas (globulares) de origen animal…",
+    "opciones": [
+      "Protegen y soportan los tejidos (forman parte el pelo, piel, uñas).",
+      "Son insolubles debido a su estructura molecular.",
+      "Engloban una proporción alta de aminoácidos esenciales.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.6. En cuanto a la digestión de las proteínas…",
+    "opciones": [
+      "La principal vía para eliminar el nitrógeno proteico es la urea en la orina.",
+      "La mayoría de aminoácidos serán utilizados como combustible.",
+      "El organismo no necesita degradar las proteínas de la dieta en aminoácidos para poder aprovecharlas.",
+      "Ninguna de las respuestas anteriores es correcta."
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.7. El valor nutritivo de las proteínas (VN)…",
+    "opciones": [
+      "Depende de la cantidad y proporción de aminoácidos no esenciales de la proteína en relación a los necesarios para la síntesis de proteínas en humanos.",
+      "Ayuda a conocer la capacidad de una proteína para satisfacer las necesidades de oxígeno de una persona.",
+      "Para conocerlo, se utiliza el índice de aminoácidos indispensables digestibles (DIAAS).",
+      "Ninguna de las respuestas anteriores es correcta."
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.8. En relación a las proteínas de origen vegetal…",
+    "opciones": [
+      "Es recomendable que su consumo suponga la mitad de las proteínas totales de la dieta por sus grandes beneficios para nuestra salud.",
+      "Suelen ser de mayor tamaño y con mayor número de aminoácidos, por lo que son más difíciles de digerir.",
+      "Se suele considerar que las de origen vegetal son de “mejor” calidad nutricional.",
+      "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.9. La recomendación general de la OMS/FAO establece para adultos sanos un valor de referencia de…",
+    "opciones": [
+      "0,2 g/kg/día (proteína de alto valor biológico) y 1,5 g/kg/día (dietas mixtas).",
+      "1,5 g/kg/día (proteína de alto valor biológico) y 0,5 g/kg/día (dietas mixtas).",
+      "2 g/kg/día (proteína de alto valor biológico) y 1,5 g/kg/día (dietas mixtas).",
+      "0,8 g/kg/día (proteína de alto valor biológico) y 1,0 g/kg/día (dietas mixtas)."
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.10. En relación al periodo de embarazo y la lactancia…",
+    "opciones": [
+      "En embarazos múltiples, las necesidades proteicas serán menores.",
+      "El requerimiento de proteínas se ve aumentado debido al desarrollo de nuevos tejidos, además de la segregación de la leche materna.",
+      "La EFSA (European Food Safety Authority) recomienda un valor adicional de 28 g/día en el primer trimestre, 9 g/día en el segundo y 1 g/día en el tercer trimestre de gestación.",
+      "Ninguna de las respuestas anteriores es correcta."
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.11. Además de carbono (C), hidrógeno (H), oxígeno (O) y nitrógeno (N), ¿qué otros elementos pueden contener algunas proteínas?",
+    "opciones": [
+      "Azufre (S) y fósforo (P)",
+      "Únicamente sodio (Na) y cloro (Cl)",
+      "Exclusivamente potasio (K) y flúor (F)",
+      "Ningún otro elemento químico"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.12. ¿De qué término griego procede la palabra «proteína» y cuál es su significado?",
+    "opciones": [
+      "De lipos, que significa reserva energética",
+      "De proteios, que significa primordial, fundamental o primario",
+      "De glykos, que significa dulce",
+      "De peptos, que significa insoluble"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.13. ¿Qué componente de la estructura general de un aminoácido es el responsable de la diversidad entre los aproximadamente 20 aminoácidos proteinogénicos?",
+    "opciones": [
+      "El grupo amino (-NH2)",
+      "El grupo carboxilo o ácido (-COOH)",
+      "La cadena lateral o grupo -R",
+      "El átomo de hidrógeno unido al carbono alfa"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.14. En la estructura secundaria de las proteínas, ¿qué diferencia a la hélice alfa (α) de la conformación beta (β)?",
+    "opciones": [
+      "La hélice alfa carece de puentes de hidrógeno y la conformación beta solo usa enlaces iónicos",
+      "La hélice alfa solo existe en vegetales y la conformación beta solo en animales",
+      "La conformación beta es helicoidal y la hélice alfa tiene forma de zigzag",
+      "En la hélice alfa los puentes de hidrógeno se forman entre aminoácidos de la misma cadena, mientras que en la conformación beta (lámina plegada en zigzag) se establecen entre cadenas diferentes"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.15. ¿Cómo se denomina el proceso por el cual una proteína pierde su estructura terciaria y sus propiedades biológicas a causa del calor (cocción) o variaciones de pH?",
+    "opciones": [
+      "Desnaturalización",
+      "Saponificación",
+      "Hidrogenación",
+      "Descarboxilación"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.16. ¿Qué caracteriza a la estructura cuaternaria de las proteínas?",
+    "opciones": [
+      "La secuencia lineal simple de aminoácidos",
+      "La unión mediante enlaces no covalentes de varias cadenas peptídicas con estructura terciaria llamadas protómeros (entre 2 y 60)",
+      "El plegamiento de un único aminoácido sobre sí mismo",
+      "La pérdida de la estructura globular por acción del calor"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.17. Según la clasificación de Laidlaw y Kopple (1987), ¿qué nueve aminoácidos son esenciales o indispensables?",
+    "opciones": [
+      "Alanina, asparagina, ácido aspártico, ácido glutámico, serina, glicina, prolina, tirosina y cisteína",
+      "Arginina, cisteína, glutamina, glicina, prolina, tirosina, alanina, serina y valina",
+      "Fenilalanina, histidina, isoleucina, leucina, lisina, metionina, treonina, triptófano y valina",
+      "Leucina, isoleucina, valina, alanina, glicina, prolina, serina, taurina y creatina"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.18. ¿Qué grupo de aminoácidos se clasifica como condicionalmente esenciales (o semiesenciales) según Laidlaw y Kopple?",
+    "opciones": [
+      "Fenilalanina, triptófano, lisina y metionina",
+      "Alanina, asparagina, ácido aspártico, ácido glutámico y serina",
+      "Leucina, isoleucina, valina y treonina",
+      "Arginina, cisteína, glutamina, glicina, prolina y tirosina"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.19. ¿Cuáles son los cinco aminoácidos no esenciales o dispensables en la clasificación de Laidlaw y Kopple?",
+    "opciones": [
+      "Alanina, asparagina, ácido aspártico, ácido glutámico y serina",
+      "Arginina, glutamina, glicina, prolina y tirosina",
+      "Histidina, lisina, metionina, treonina y valina",
+      "Fenilalanina, isoleucina, leucina, triptófano y cisteína"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.20. Atendiendo a su composición química, ¿cómo se diferencian las holoproteínas de las heteroproteínas?",
+    "opciones": [
+      "Las holoproteínas son siempre vegetales y las heteroproteínas son siempre animales",
+      "Las holoproteínas (simples) están compuestas exclusivamente por aminoácidos, mientras que las heteroproteínas (conjugadas) contienen aminoácidos y una sustancia no proteica llamada grupo prostético",
+      "Las holoproteínas contienen lípidos y las heteroproteínas carecen de nitrógeno",
+      "Las heteroproteínas no poseen enlaces peptídicos"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.21. Dentro de las holoproteínas, ¿qué ejemplos pertenecen a proteínas globulares y cuáles a proteínas fibrosas?",
+    "opciones": [
+      "Globulares: colágeno y queratina; Fibrosas: albúmina e insulina",
+      "Globulares: actina y miosina; Fibrosas: enzimas y prolactina",
+      "Globulares: albúmina, insulina, hormona del crecimiento, prolactina y enzimas; Fibrosas: colágeno, queratina, elastinas, actina y miosina",
+      "Globulares: caseína y hemoglobina; Fibrosas: inmunoglobulinas e histonas"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.22. Según la naturaleza de su grupo prostético, ¿a qué tipo de heteroproteínas pertenecen la caseína, la hemoglobina y las inmunoglobulinas respectivamente?",
+    "opciones": [
+      "Lipoproteína, nucleoproteína y metaloproteína",
+      "Glucoproteína, fosfoproteína y cromoproteína",
+      "Nucleoproteína, lipoproteína y fosfoproteína",
+      "Fosfoproteína (fosfato), cromoproteína porfirínica (pigmento) y glucoproteína (glúcido)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.23. Dentro de las proteínas de origen animal, ¿qué tipo corresponde al colágeno y la elastina, y dónde se encuentran las protaminas o histonas?",
+    "opciones": [
+      "Colágeno y elastina son escleroproteínas (fibrosas); las protaminas o histonas se encuentran, por ejemplo, en las huevas de pescado",
+      "Colágeno y elastina son esferoproteínas; las protaminas solo existen en la leche",
+      "Colágeno y elastina son protaminas; las histonas forman el pelo y las uñas",
+      "Todas ellas son proteínas exclusivas de los cereales"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.24. Entre las proteínas de origen vegetal presentes en cereales, ¿qué dos proteínas forman el gluten?",
+    "opciones": [
+      "Zeína y caseína",
+      "Gliadina (prolamina) y glutenina (glutelina)",
+      "Albúmina y globulina",
+      "Actina y miosina"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.25. ¿Qué ocurre en el estómago al iniciarse la digestión de las proteínas?",
+    "opciones": [
+      "Actúan la tripsina y la quimiotripsina liberando glucosa",
+      "Se absorben las proteínas completas sin sufrir cambios",
+      "El ácido clorhídrico desnaturaliza las proteínas y activa el pepsinógeno a pepsina, liberando péptidos y algunos aminoácidos libres",
+      "Se produce el ciclo de la urea para excretar el nitrógeno"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.26. En el duodeno y yeyuno, ¿qué enzimas del jugo pancreático continúan la digestión de las proteínas?",
+    "opciones": [
+      "Amilasa salival y lactasa",
+      "Pepsina y lipoproteína lipasa",
+      "Sacarasa y maltasa",
+      "Endopeptidasas (tripsina y quimiotripsina) y exopeptidasas (A y B)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.27. ¿En qué consiste el «recambio proteico» en el organismo?",
+    "opciones": [
+      "Es el mecanismo constante de síntesis y degradación de las propias proteínas corporales para reutilizarlas, siendo una de las principales causas del consumo energético en reposo",
+      "Es la sustitución de las proteínas animales por hidratos de carbono en el intestino",
+      "Es la eliminación directa de aminoácidos intactos por el sudor",
+      "Es la conversión de fibra dietética en aminoácidos esenciales"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.28. ¿Qué sucede con el resto cetoácido de los aminoácidos cuando hay un déficit de glúcidos frente a cuando hay un exceso de ingesta proteica sin necesidad energética?",
+    "opciones": [
+      "En ambos casos se elimina intacto por la bilis",
+      "En déficit de glúcidos genera energía; en exceso proteico sin necesidad energética puede transformarse en grasa que se almacena",
+      "Se almacena en forma de proteína de reserva ilimitada en el páncreas",
+      "Se convierte directamente en vitaminas del grupo B"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.29. ¿Qué aminas biógenas con importante actividad biológica se forman a partir de la histidina y del triptófano respectivamente?",
+    "opciones": [
+      "Creatinina y colina",
+      "Glutamato y glicina",
+      "Histamina (a partir de histidina por descarboxilación) y serotonina (a partir de triptófano)",
+      "Óxido nítrico y melanina"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.30. ¿Qué aminoácido desempeña funciones metilantes clave para formar moléculas como la creatinina o la colina, y qué dos aminoácidos actúan en la neurotransmisión?",
+    "opciones": [
+      "Lisina como metilante; valina y leucina como neurotransmisores",
+      "Prolina como metilante; serina y alanina como neurotransmisores",
+      "Triptófano como metilante; fenilalanina y tirosina como neurotransmisores",
+      "Metionina en funciones metilantes; glutamato y glicina en funciones de neurotransmisión"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.31. ¿Cuál de los siguientes grupos corresponde a trastornos congénitos del metabolismo de los aminoácidos?",
+    "opciones": [
+      "Fenilcetonuria, cistinuria, homocistinuria, tirosinemia, acidemia orgánica y enfermedades del ciclo de la urea",
+      "Aterogénesis, hipercolesterolemia familiar y diabetes tipo 2",
+      "Intolerancia a la lactosa y enfermedad celíaca únicamente",
+      "Escorbuto, raquitismo y beriberi"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.32. En un organismo con un buen equilibrio nutricional, ¿qué porcentaje máximo de energía suele proceder de la combustión de proteínas (4 kcal/g)?",
+    "opciones": [
+      "Entre el 40% y el 50%",
+      "No más de un 15-20% de dicha energía",
+      "Exactamente el 0% en todas las circunstancias",
+      "Más del 60%"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.33. Relaciona correctamente los siguientes ejemplos de proteínas con su función principal: hemoglobina/albúmina, actina/miosina y anticuerpos.",
+    "opciones": [
+      "Hemoglobina/albúmina: contráctil; Actina/miosina: defensiva; Anticuerpos: transporte",
+      "Hemoglobina/albúmina: energética; Actina/miosina: reguladora; Anticuerpos: plástica",
+      "Hemoglobina/albúmina: transporte; Actina/miosina: contráctil; Anticuerpos: defensiva",
+      "Todas ellas cumplen exclusivamente función de reserva"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.34. ¿Qué mide el Valor Biológico (VB) de una proteína y cuál es su fórmula?",
+    "opciones": [
+      "La proporción de nitrógeno ingerido que se elimina por heces: VB = (N fecal / N ingerido) × 100",
+      "La cantidad total de gramos de proteína por cada 100 g de alimento",
+      "La digestibilidad exclusiva en el estómago: VB = (N gástrico / N total) × 100",
+      "La proporción de nitrógeno absorbido que es retenido por el organismo: VB = (N retenido / N absorbido) × 100"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.35. ¿Qué indica el Coeficiente de Digestibilidad (CD) y qué valores habituales presentan las proteínas animales frente a las vegetales?",
+    "opciones": [
+      "Mide la proporción de nitrógeno proteico absorbido respecto al ingerido; es > 90% en proteínas animales y del 70-90% en vegetales (excepto soja y legumbres > 90%)",
+      "Mide el porcentaje de agua de la proteína; es siempre del 50% en animales y 100% en vegetales",
+      "Mide únicamente el nitrógeno eliminado por la orina",
+      "Es siempre más alto en cereales refinados que en huevos o carnes"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.36. ¿Qué diferencia al Coeficiente de Digestibilidad Verdadera (CDV) del Coeficiente de Digestibilidad (CD) aparente?",
+    "opciones": [
+      "El CDV no tiene en cuenta las pérdidas fecales",
+      "El CDV tiene en cuenta que parte del nitrógeno excretado por las heces es endógeno (no solo el no absorbido de la dieta)",
+      "El CDV solo se calcula en deportistas de fuerza",
+      "El CDV se expresa en gramos por litro de orina"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.37. ¿Qué mide la Utilización Neta Proteica (UNP) y qué valor corresponde a una proteína de óptima calidad?",
+    "opciones": [
+      "Mide el porcentaje de aminoácidos no esenciales; óptimo = 10",
+      "Mide el nitrógeno excretado en el sudor; óptimo = 50",
+      "Mide la proporción de nitrógeno consumido que queda retenido en el organismo (UNP = N retenido / N ingerido × 100); una proteína de óptima calidad tiene un UNP de 100",
+      "Mide la cantidad de urea en sangre; óptimo = 0"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.38. ¿Qué evalúa el índice PDCAAS, cuál es su fórmula y cuál es la puntuación máxima que puede recibir una proteína?",
+    "opciones": [
+      "Evalúa solo la grasa asociada a la proteína; puntuación máxima de 100",
+      "Evalúa la velocidad de masticación; puntuación máxima de 10",
+      "Evalúa solo el nitrógeno urinario; puntuación máxima de 5,0",
+      "Combina el cómputo químico y la digestibilidad proteica [PDCAAS = (CQ × CD) / 100]; su cifra máxima es 1,0 (y 0 si carece totalmente de un aminoácido esencial)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.39. ¿Por qué el método DIAAS (Índice de Aminoácidos Indispensables Digestibles) resulta actualmente preferible al PDCAAS?",
+    "opciones": [
+      "Porque emplea la digestibilidad de cada aminoácido en el íleon (la parte más fiable), superando la limitación del PDCAAS que asumía igual digestibilidad a lo largo de todo el intestino",
+      "Porque no requiere conocer la composición en aminoácidos esenciales",
+      "Porque solo se aplica a proteínas de origen animal",
+      "Porque sustituye el concepto de nitrógeno por el de colesterol"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.40. ¿Qué dos proteínas se utilizan clásicamente como proteínas de referencia por presentar un Valor Biológico (VB) de 100?",
+    "opciones": [
+      "Pan blanco y cacahuete",
+      "Leche humana y huevo de gallina",
+      "Arroz refinado y patatas",
+      "Trigo entero y guisantes"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.41. ¿Qué porcentaje aproximado de nitrógeno contiene una proteína y qué factor de conversión se utiliza para calcular el nitrógeno ingerido?",
+    "opciones": [
+      "Contiene un 50% de nitrógeno (1 g por cada 2 g de proteína)",
+      "Contiene un 5% de nitrógeno (1 g por cada 20 g de proteína)",
+      "Contiene aproximadamente un 16% de nitrógeno (1 g de nitrógeno por cada 6,25 g de proteína)",
+      "Contiene un 30% de nitrógeno (1 g por cada 3,3 g de proteína)"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.42. Según la figura de fuentes alimentarias de proteína en España (1991 vs 2011), ¿qué tendencia se observa en la ingesta diaria de proteínas y qué grupo sigue siendo la principal fuente?",
+    "opciones": [
+      "Disminuyó de 99 g/d a 60 g/d y la principal fuente son las frutas",
+      "Se mantuvo en 50 g/d y la principal fuente son las legumbres (40%)",
+      "Desapareció el consumo de lácteos y pescados en 2011",
+      "Aumentó de 94 g/d (14% kcal) en 1991 a 99 g/d (16% kcal) en 2011, siendo las carnes la principal fuente (33% en 1991 y 30% en 2011)"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.43. ¿Qué alimentos de origen vegetal presentan todos los aminoácidos esenciales en proporción adecuada para ser considerados proteínas completas o de buena calidad?",
+    "opciones": [
+      "Soja y derivados (como el tofu), garbanzos, algunos tipos de alubias, quinoa, pistachos y amaranto",
+      "Únicamente el pan blanco y el azúcar de caña",
+      "Solo las manzanas y las peras",
+      "Ningún alimento vegetal contiene todos los aminoácidos esenciales"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.44. ¿Por qué las proteínas vegetales pueden presentar una digestibilidad ligeramente menor y cómo puede mejorarse?",
+    "opciones": [
+      "Por su exceso de colesterol; se mejora friéndolas en manteca",
+      "Por la presencia de fibra y antinutrientes; se puede aumentar mediante la cocción y otras técnicas como el remojo previo",
+      "Porque carecen de enlaces peptídicos; no es posible mejorarla",
+      "Por su alto contenido en lactosa; se mejora añadiendo sal"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.45. Respecto a las proteínas completas e incompletas, ¿qué afirmación es correcta sobre los ultraprocesados animales y la complementación proteica?",
+    "opciones": [
+      "Todo alimento de origen animal, incluidos salchichas, fiambres o surimi, siempre tiene proteína completa",
+      "Las legumbres y cereales deben ingerirse obligatoriamente en el mismo plato y en la misma cucharada para complementarse",
+      "Alimentos animales ultraprocesados como salchichas, fiambre o surimi no tienen proteína completa; además, la complementación proteica puede realizarse a lo largo del día y no necesariamente en la misma comida",
+      "La proteína de las legumbres solo puede complementarse con suplementos sintéticos"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.46. En una dieta vegetariana (Caso práctico 1), ¿qué aminoácido suele ser limitante en las legumbres (como las lentejas) y cuál en los cereales (como el trigo o el arroz)?",
+    "opciones": [
+      "En las legumbres es la glucosa y en los cereales es el almidón",
+      "En las legumbres es la lisina y en los cereales es la metionina",
+      "En ambos grupos el único aminoácido limitante es la alanina",
+      "En las legumbres es limitante la metionina y en los cereales es limitante la lisina"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.47. Según la Tabla 1 de calidad proteica (VB), ¿qué alimento vegetal presenta un Valor Biológico (VB) de 86, incluso superior al de la carne (74) o el pescado (76)?",
+    "opciones": [
+      "El arroz integral",
+      "El pan blanco",
+      "El cacahuete",
+      "Las patatas"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.48. ¿Qué patología citada en el Tema 6 requiere habitualmente un aporte MENOR de proteínas respecto a las recomendaciones generales?",
+    "opciones": [
+      "El embarazo múltiple",
+      "La insuficiencia renal",
+      "El crecimiento infantil normal",
+      "La práctica de deportes de fuerza"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.49. Durante el embarazo, ¿qué valores adicionales de proteína recomienda la EFSA para el primer, segundo y tercer trimestre de gestación?",
+    "opciones": [
+      "28 g/día en el primero, 9 g/día en el segundo y 1 g/día en el tercero",
+      "10 g/día fijos durante los tres trimestres",
+      "1 g/día en el primer trimestre, 9 g/día en el segundo y 28 g/día en el tercer trimestre",
+      "No recomienda ningún incremento hasta después del parto"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.50. ¿Por qué en los adultos de edades más avanzadas NO disminuyen las necesidades proteicas y qué ingesta suele recomendarse en estudios recientes?",
+    "opciones": [
+      "Porque se detiene completamente el recambio proteico hepático e intestinal",
+      "Porque deben reducir la ingesta a 0,4 g/kg/día para evitar ganar músculo",
+      "Porque su organismo deja de utilizar proteínas para renovar tejidos",
+      "Porque existe un mayor recambio hepático e intestinal y mayor catabolismo proteico; deben consumir mínimo 0,8 g/kg/día y estudios muestran que 1 g/kg/día mantiene el balance nitrogenado y estimula la masa muscular"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.51. En el Caso práctico 2 (Antonio), si ingiere 80 g de proteína al día, ¿cuántos gramos de nitrógeno ingerido le corresponden según la fórmula N ingerido = proteínas (g) / 6,25?",
+    "opciones": [
+      "12,8 g de nitrógeno ingerido",
+      "80 g de nitrógeno ingerido",
+      "500 g de nitrógeno ingerido",
+      "6,25 g de nitrógeno ingerido"
+    ],
+    "correcta": 0
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.52. Si al calcular el balance nitrogenado estimado [BN = N ingerido - (N ureico urinario + 4)] se obtiene un resultado negativo (por ejemplo, BN = -3,34 en el Caso práctico 2), ¿qué indica?",
+    "opciones": [
+      "Un aumento rápido de la masa muscular",
+      "Un deterioro en la composición corporal de la masa magra (pérdida muscular / balance proteico insuficiente)",
+      "Un equilibrio nutricional perfecto",
+      "Un exceso tóxico de ingesta proteica"
+    ],
+    "correcta": 1
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.53. ¿Cuál es el rango general de ingesta proteica diaria recomendada para personas deportistas?",
+    "opciones": [
+      "De 0,5 a 0,7 g/kg/día",
+      "Exactamente 0,8 g/kg/día igual que en población sedentaria",
+      "De 1,2 a 1,8-2 g/kg/día aproximadamente, de forma individualizada",
+      "Más de 3,5 g/kg/día en todos los casos"
+    ],
+    "correcta": 2
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.54. En deportistas de fuerza y ganancia de masa muscular, ¿cuál es el límite superior a partir del cual una mayor ingesta de proteínas NO presenta beneficios y podría causar efectos adversos?",
+    "opciones": [
+      "A partir de 0,8 g/kg/día",
+      "A partir de 1,0 g/kg/día",
+      "A partir de 1,2 g/kg/día",
+      "Cantidades superiores a 2-2,5 g/kg/día"
+    ],
+    "correcta": 3
+  },
+  {
+    "tema": "Unidad 6",
+    "pregunta": "6.55. En deportistas que buscan ganar masa muscular, ¿por qué es muy importante mantener llenos los depósitos de glucógeno muscular y de dónde suelen derivar los suplementos proteicos comerciales?",
+    "opciones": [
+      "Para evitar el catabolismo proteico (si no, habría que subir la proteína hasta un máximo de 2,0 g/kg en lugar de 1,8 g/kg); los suplementos suelen derivar de la leche, huevos o soja, pero no aportan grandes ventajas sobre alimentos naturales",
+      "Para impedir la absorción de aminoácidos esenciales; los suplementos derivan exclusivamente de verduras de hoja verde",
+      "Porque el glucógeno sustituye a las proteínas en la síntesis muscular; los suplementos son siempre obligatorios",
+      "Porque sin suplementos deportivos es imposible cubrir 1,5 g/kg/día con la dieta"
+    ],
+    "correcta": 0
   }
     
 
